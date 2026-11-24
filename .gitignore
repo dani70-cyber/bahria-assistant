@@ -3,3 +3,4 @@ venv/
 data/processed/
 __pycache__/
 *.code-workspace
+data/raw/
