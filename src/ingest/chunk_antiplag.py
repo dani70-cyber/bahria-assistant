@@ -8,7 +8,7 @@ with open("data/processed/pages.json", "r", encoding="utf-8") as f:
 
 DOC = "anti_plagiarism_2023"
 LETTERHEAD = "HIGHER EDUCATION COMMISSION OF PAKISTAN"
-MERGE =True  # pehle prints dekho, theek hon to True karo
+MERGE =False  # pehle prints dekho, theek hon to True karo
 
 para_pattern = r"^\d+\.$"
 faq_pattern = r"^Q\d+\."
