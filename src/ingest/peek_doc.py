@@ -1,8 +1,7 @@
 import json
 
-DOC = "admission_policy"
-PAGES = [37]
-
+DOC = "anti_plagiarism_2023"
+PAGES = [17, 18, 19, 20, 23]
 with open("data/processed/pages.json", "r", encoding="utf-8") as f:
     pages = json.load(f)
 
@@ -12,5 +11,5 @@ for item in pages:
         print("PAGE:", item["page"])
         print("-" * 60)
         # repr() se chhupe hue spaces aur \n bhi nazar aate hain
-        for line in item["text"].split("\n")[:8]:
+        for line in item["text"].split("\n")[:15]:
             print(repr(line))
