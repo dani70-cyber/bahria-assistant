@@ -1,7 +1,7 @@
 import json
 
-DOC = "drug_handbook_2026"
-PAGES = [1, 2, 3]
+DOC = "prospectus_2026"
+PAGES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 with open("data/processed/pages.json", "r", encoding="utf-8") as f:
     pages = json.load(f)
 
