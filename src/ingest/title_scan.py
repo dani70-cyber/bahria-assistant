@@ -11,3 +11,4 @@ for p in pages:
     if p["doc"] == DOC and START <= p["page"] <= END:
         lines = [l.strip() for l in p["text"].split("\n") if l.strip()]
         print(p["page"], "|", lines[:2], "| chars:", len(p["text"]))
+        
