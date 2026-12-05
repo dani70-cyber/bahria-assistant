@@ -5,7 +5,10 @@ import time
 import requests
 from dotenv import load_dotenv
 
+# retrieve.py ab isi folder (src/rag) mein hai, kg.py src/kg mein
+sys.path.append(os.path.join(os.path.dirname(__file__), "..", "kg"))
 from retrieve import retrieve
+from kg import query_kg, facts_to_text
 
 load_dotenv()
 
@@ -17,12 +20,14 @@ RETRIES = 3
 
 SYSTEM_PROMPT = (
     "Tum Bahria University Smart Assistant ho. "
-    "Sirf neeche diye gaye CONTEXT se jawab do. Apni taraf se kuch mat banao. "
+    "Sirf neeche diye gaye KG FACTS aur CONTEXT se jawab do. Apni taraf se kuch mat banao. "
+    "KG FACTS saaf aur verified hain, pehle unhein istemal karo; zaroorat ho to CONTEXT se mukammal karo. "
+    "Agar do documents mein farq ho (jaise alag raqam), to dono batao, har ek ke citation ke saath. "
     "Sirf wohi batao jo sawal mein poocha gaya hai. Extra qawaid ya ghair-zaroori tafseel mat likho. "
     "Jawab zyada se zyada 3-4 chhote jumlon mein do. "
     "Markdown bilkul istemal mat karo: koi ** ya * ya # nahi, sirf saada text. "
     "Har jumle ke baad citation sirf is shakal mein likho: [doc_name, p<page>]. "
-    "Agar context mein jawab nahi hai to sirf yeh kaho: "
+    "Agar KG FACTS aur CONTEXT mein jawab nahi hai to sirf yeh kaho: "
     "'Yeh maloom nahi, official documents mein nahi mila.' "
     "Jawab usi zabaan mein do jis mein sawal poocha gaya "
     "(English, Urdu ya Roman Urdu)."
@@ -35,6 +40,14 @@ def build_context(chunks):
         header = f"[{c['doc_name']}, p{c['page']}] {c['section_title']}"
         parts.append(header + "\n" + c["text"])
     return "\n\n---\n\n".join(parts)
+
+
+def build_user_message(question, chunks, facts):
+    msg = ""
+    if facts:
+        msg += "KG FACTS:\n" + facts_to_text(facts) + "\n\n"
+    msg += "CONTEXT:\n" + build_context(chunks) + "\n\nSAWAL: " + question
+    return msg
 
 
 def call_gemini(model_name, user_msg):
@@ -66,10 +79,7 @@ def call_gemini(model_name, user_msg):
     return "", last_error
 
 
-def ask_llm(question, chunks):
-    context = build_context(chunks)
-    user_msg = f"CONTEXT:\n{context}\n\nSAWAL: {question}"
-
+def ask_llm(user_msg):
     errors = []
     for model_name in GEMINI_MODELS:
         text, error = call_gemini(model_name, user_msg)
@@ -80,8 +90,10 @@ def ask_llm(question, chunks):
 
 
 def answer(question, k=5):
-    chunks = retrieve(question, k=k)
-    return ask_llm(question, chunks), chunks
+    facts = query_kg(question)            # KG: saaf facts (khali bhi ho sakte hain)
+    chunks = retrieve(question, k=k)      # RAG: hamesha chalta hai
+    user_msg = build_user_message(question, chunks, facts)
+    return ask_llm(user_msg), chunks, facts
 
 
 if __name__ == "__main__":
@@ -89,9 +101,13 @@ if __name__ == "__main__":
         "plagiarism ki saza kya hai?",
         "attendance ki shart kya hai?",
         "BUMDC mein MBBS ke first position ko kitna scholarship milta hai?",
+        "late fee kitni hai?",
+        "grade B ke liye kitne marks chahiye?",
+        "aaj ka mausam kaisa hai?",
     ]
     for q in questions:
-        text, chunks = answer(q)
+        text, chunks, facts = answer(q)
         print("\nSawal:", q)
+        print("KG facts:", len(facts), "| RAG chunks:", len(chunks))
         print("Jawab:", text)
         print("Sources:", ", ".join(f"{c['doc_name']} p{c['page']}" for c in chunks))
