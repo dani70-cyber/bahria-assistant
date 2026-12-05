@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUAI | Bahria Smart Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="app-shell">
+        <aside class="sidebar panel">
+            <div class="brand">
+                <div class="brand-orb">✦</div>
+                <div>
+                    <h1>BUAI</h1><small>BAHRIA SMART ASSISTANT</small>
+                </div>
+            </div>
+            <nav>
+                <button class="nav-item active" data-view="assistant">◈ <span>Assistant</span></button>
+                <button class="nav-item" data-view="documents">▤ <span>Documents</span></button>
+                <button class="nav-item" data-view="history">◷ <span>History</span></button>
+                <button class="nav-item" data-view="about">✦ <span>About</span></button>
+            </nav>
+            <div class="system-status"><span class="status-dot" id="sideDot"></span>
+                <div><b id="sideTitle">Checking...</b><small id="sideSub">Connecting to server</small></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div><span class="eyebrow">BAHRIA UNIVERSITY · OFFICIAL DOCUMENTS</span>
+                    <h2 id="greeting">Assalam o Alaikum.</h2>
+                </div>
+                <div class="top-right"><span class="live-pill" id="clock">--:--</span><span class="live-pill"><i
+                            id="liveDot"></i> <span id="liveText">CONNECTING</span></span>
+                    <div class="avatar">BU</div>
+                </div>
+            </header>
+
+            <!-- ASSISTANT -->
+            <section class="view active" id="view-assistant">
+                <div class="assist-grid">
+                    <article class="panel chat-panel">
+                        <div class="chat-head">
+                            <div><span class="eyebrow">ASK ANYTHING</span>
+                                <h3 id="chatTitle">Official documents assistant</h3>
+                            </div>
+                            <div class="head-right">
+                                <div class="seg" id="modeSeg"><button class="on" data-mode="docs">OFFICIAL
+                                        DOCS</button><button data-mode="general">GENERAL CHAT</button></div><button
+                                    class="clear-btn" id="clearBtn">CLEAR CHAT</button>
+                            </div>
+                        </div>
+                        <div class="messages" id="messages">
+                            <div class="empty" id="empty">
+                                <h4>What would you like to know?</h4>
+                                <p>Ask in English, Roman Urdu or Urdu. Every answer comes with a document and page
+                                    citation.</p>
+                                <div class="action-grid" id="examples"></div>
+                            </div>
+                        </div>
+                        <form id="commandForm" class="command-box">
+                            <button type="button" id="micButton" aria-label="Voice input">🎙</button><button
+                                type="button" class="lang-btn" id="langBtn" title="Voice language">EN</button><button
+                                type="button" class="tts-toggle off" id="ttsBtn" title="Speak replies">🔊</button>
+                            <input id="commandInput" placeholder="Type or speak your question..." autocomplete="off"
+                                maxlength="500">
+                            <button class="send-button" id="sendBtn" aria-label="Send question">➜</button>
+                        </form>
+                    </article>
+
+                    <div class="side-col">
+                        <article class="panel core-card">
+                            <div class="core-rings">
+                                <div class="core-inner">
+                                    <div class="core-symbol">◈</div><b>BUAI</b><small id="coreSmall">READY TO
+                                        ASSIST</small>
+                                </div>
+                            </div>
+                            <div class="wave idle" id="wave" aria-hidden="true">
+                                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                            </div>
+                            <p id="assistantStatus">Standing by for your question</p>
+                            <select id="voiceSel" class="voice-sel" title="BUAI voice (English)"></select>
+                        </article>
+                        <article class="panel stats-card">
+                            <div class="card-heading"><span class="eyebrow">KNOWLEDGE BASE</span><span
+                                    class="tiny-live">● INDEXED</span></div>
+                            <div class="kv">
+                                <div><b>5</b><small>DOCUMENTS</small></div>
+                                <div><b>832</b><small>CHUNKS</small></div>
+                                <div><b>129</b><small>KG FACTS</small></div>
+                                <div><b>3</b><small>LANGUAGES</small></div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-label"><span>QUESTIONS THIS SESSION</span><b id="qCount">0</b></div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-label"><span>AVG RESPONSE</span><b id="avgTime">—</b></div>
+                                <div class="meter"><i id="avgBar" style="width:0%"></i></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DOCUMENTS -->
+            <section class="view" id="view-documents">
+                <div class="doc-grid">
+                    <article class="panel doc"><span class="eyebrow">POLICY</span>
+                        <h3>Student Handbook (Spring 2026)</h3>
+                        <p>Attendance, grading, GPA, fees, discipline and academic rules.</p>
+                        <b>449</b><small>chunks</small>
+                    </article>
+                    <article class="panel doc"><span class="eyebrow">POLICY</span>
+                        <h3>Admission Policy</h3>
+                        <p>Admission criteria, documents, transfers, fee and refund rules.</p>
+                        <b>254</b><small>chunks</small>
+                    </article>
+                    <article class="panel doc"><span class="eyebrow">POLICY</span>
+                        <h3>Anti-Plagiarism Policy (2023)</h3>
+                        <p>Definitions, procedures, penalties and FAQs on plagiarism.</p><b>85</b><small>chunks</small>
+                    </article>
+                    <article class="panel doc"><span class="eyebrow">POLICY</span>
+                        <h3>Drug Policy Handbook (2026)</h3>
+                        <p>University policy on drugs and related disciplinary action.</p><b>17</b><small>chunks</small>
+                    </article>
+                    <article class="panel doc"><span class="eyebrow">INFO</span>
+                        <h3>Prospectus 2026</h3>
+                        <p>Programs, scholarships and general university information.</p><b>27</b><small>chunks</small>
+                    </article>
+                </div>
+            </section>
+
+            <!-- HISTORY -->
+            <section class="view" id="view-history">
+                <article class="panel hist" id="histList"></article>
+            </section>
+
+            <!-- ABOUT -->
+            <section class="view" id="view-about">
+                <article class="panel about"><span class="eyebrow">HOW IT WORKS</span>
+                    <h3>BUAI pipeline</h3>
+                    Your question is first language-detected, then BUAI pulls context from both a hand-curated
+                    <code>Knowledge Graph</code> and <code>RAG</code> retrieval (bge-m3 + ChromaDB, 832 chunks). Both go
+                    into a single LLM call (Gemini, with Groq as backup), and the answer comes back with a citation
+                    (document and page).<br><br>
+                    BUAI replies in the language you use: English, Roman Urdu or Urdu. In Official docs mode, answers
+                    are based only on the official documents, and BUAI says so when the answer is not in them. General
+                    chat mode answers from the AI's general knowledge and is clearly labeled as not verified. For
+                    important matters, always confirm with the university office.<br><br>
+                    <b>Bahria University AI course · Semester Project</b>
+                </article>
+            </section>
+
+            <footer>BUAI · BAHRIA SMART ASSISTANT</footer>
+        </main>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

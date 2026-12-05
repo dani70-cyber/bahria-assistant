@@ -2,13 +2,18 @@ import os
 import sys
 import threading
 import time
+from pathlib import Path
+from typing import Optional
 
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 # answer.py src/rag mein hai. Import karte hi bge-m3 aur Chroma load hote hain (aik dafa)
 sys.path.append(os.path.join(os.path.dirname(__file__), "..", "rag"))
-from answer import answer  # noqa: E402
+from answer import answer, LANG_RULE  # noqa: E402
+from llm import generate  # noqa: E402
 from lang import detect_language  # noqa: E402
 
 app = FastAPI(title="Bahria University Smart Assistant", version="0.1")
@@ -20,6 +25,10 @@ _lock = threading.Lock()
 class AskRequest(BaseModel):
     question: str = Field(..., min_length=2, max_length=500)
     k: int = Field(5, ge=1, le=10)
+    # Optional: jawab ki zabaan zabardasti set karne ke liye (voice input se Roman Urdu)
+    reply_language: Optional[str] = Field(None, pattern="^(English|Roman Urdu|Urdu)$")
+    # docs = sirf official documents (RAG + KG), general = aam chatbot jawab
+    mode: str = Field("docs", pattern="^(docs|general)$")
 
 
 class Source(BaseModel):
@@ -36,6 +45,18 @@ class AskResponse(BaseModel):
     kg_facts: int
     model: str
     seconds: float
+    mode: str = "docs"
+
+
+def general_prompt(language):
+    """General mode: documents ke bagair, aam helpful jawab."""
+    return (
+        "You are BUAI, a friendly and helpful assistant for university students. "
+        "Answer clearly in at most 5 short sentences. Use no markdown at all: plain text only. "
+        "Do not state Bahria University fees, rules, deadlines or policies; if asked about them, "
+        "tell the user to switch to Official docs mode. "
+        + LANG_RULE[language]
+    )
 
 
 @app.get("/health")
@@ -47,8 +68,20 @@ def health():
 def ask(req: AskRequest):
     question = req.question.strip()
     start = time.time()
+
+    if req.mode == "general":
+        language = req.reply_language or detect_language(question)
+        with _lock:
+            text, used = generate(general_prompt(language), question, question)
+        seconds = round(time.time() - start, 2)
+        print(f"[ask:general] {seconds}s | {used} | {question[:80]}")
+        return AskResponse(
+            answer=text, sources=[], language=language, kg_facts=0,
+            model=used, seconds=seconds, mode="general",
+        )
+
     with _lock:
-        text, chunks, facts, used = answer(question, k=req.k)
+        text, chunks, facts, used = answer(question, k=req.k, reply_language=req.reply_language)
     seconds = round(time.time() - start, 2)
 
     print(f"[ask] {seconds}s | {used} | kg={len(facts)} | {question[:80]}")
@@ -73,8 +106,21 @@ def ask(req: AskRequest):
     return AskResponse(
         answer=text,
         sources=sources,
-        language=detect_language(question),
+        language=req.reply_language or detect_language(question),
         kg_facts=len(facts),
         model=used,
         seconds=seconds,
     )
+
+
+# ---- Web UI (web/ folder: index.html, style.css, script.js) ----
+# Yeh sab routes ke BAAD rahe, taake /ask aur /health pehle match hon.
+WEB_DIR = Path(__file__).resolve().parents[2] / "web"
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return FileResponse(WEB_DIR / "index.html")
+
+
+app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")

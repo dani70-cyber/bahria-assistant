@@ -67,9 +67,9 @@ def build_user_message(question, chunks, facts, max_chars=None):
     return msg
 
 
-def answer(question, k=5):
+def answer(question, k=5, reply_language=None):
     """(jawab, chunks, kg_facts, istemal_hua_model) wapas deta hai."""
-    language = detect_language(question)
+    language = reply_language or detect_language(question)
     system_prompt = build_system_prompt(language)
     t0 = time.time()
     facts = query_kg(question)            # KG: saaf facts (khali bhi ho sakte hain)

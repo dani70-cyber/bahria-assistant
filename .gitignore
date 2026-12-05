@@ -4,4 +4,4 @@ data/processed/
 __pycache__/
 *.code-workspace
 data/raw/
-data/chroma/
+data/chroma/kg_dump*.txt
