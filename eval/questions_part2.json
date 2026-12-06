@@ -1,0 +1,298 @@
+[
+    {
+        "id": 31,
+        "lang": "English",
+        "q": "What is the grade point for a B+ grade?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                80
+            ]
+        ]
+    },
+    {
+        "id": 32,
+        "lang": "English",
+        "q": "Which grade is given for 85% and above?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                80
+            ]
+        ]
+    },
+    {
+        "id": 33,
+        "lang": "English",
+        "q": "What is the prize money for second position in the MBBS merit scholarship?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                66
+            ]
+        ]
+    },
+    {
+        "id": 34,
+        "lang": "English",
+        "q": "What similarity percentage is allowed in Turnitin?",
+        "gold": [
+            [
+                "anti_plagiarism_2023",
+                21
+            ],
+            [
+                "anti_plagiarism_2023",
+                24
+            ]
+        ]
+    },
+    {
+        "id": 35,
+        "lang": "English",
+        "q": "What is the minimum credit load per semester?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                18
+            ]
+        ]
+    },
+    {
+        "id": 36,
+        "lang": "English",
+        "q": "How many total credit hours are required for the degree?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                25
+            ]
+        ]
+    },
+    {
+        "id": 37,
+        "lang": "English",
+        "q": "How can I apply for rechecking of my answer sheet?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                41
+            ]
+        ]
+    },
+    {
+        "id": 38,
+        "lang": "English",
+        "q": "What happens if my answer sheet is lost or damaged?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                42
+            ]
+        ]
+    },
+    {
+        "id": 39,
+        "lang": "Roman Urdu",
+        "q": "installments mein fee kaise jama karwa sakte hain?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                28
+            ]
+        ]
+    },
+    {
+        "id": 40,
+        "lang": "Roman Urdu",
+        "q": "absent hone par enrolment kab suspend hota hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                21
+            ]
+        ]
+    },
+    {
+        "id": 41,
+        "lang": "Roman Urdu",
+        "q": "exam mein nakal ki saza kya hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                39
+            ],
+            [
+                "handbook_spring_2026",
+                114
+            ]
+        ]
+    },
+    {
+        "id": 42,
+        "lang": "Roman Urdu",
+        "q": "student affairs office se kaise rabta karein?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                111
+            ]
+        ]
+    },
+    {
+        "id": 43,
+        "lang": "Roman Urdu",
+        "q": "admission ke liye kaun se documents chahiye?",
+        "gold": [
+            [
+                "admission_policy",
+                46
+            ]
+        ]
+    },
+    {
+        "id": 44,
+        "lang": "Roman Urdu",
+        "q": "merit list kaise banti hai?",
+        "gold": [
+            [
+                "admission_policy",
+                20
+            ],
+            [
+                "admission_policy",
+                33
+            ],
+            [
+                "admission_policy",
+                51
+            ]
+        ]
+    },
+    {
+        "id": 45,
+        "lang": "Urdu",
+        "q": "سمسٹر کے لیے کم از کم کتنے کریڈٹ لینے ہوتے ہیں؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                18
+            ]
+        ]
+    },
+    {
+        "id": 46,
+        "lang": "Urdu",
+        "q": "امتحان کی جوابی کاپی گم ہو جائے تو کیا ہوتا ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                42
+            ]
+        ]
+    },
+    {
+        "id": 47,
+        "lang": "Urdu",
+        "q": "داخلہ ٹیسٹ میں پاس ہونے کے لیے کتنے نمبر چاہئیں؟",
+        "gold": [
+            [
+                "admission_policy",
+                19
+            ]
+        ]
+    },
+    {
+        "id": 48,
+        "lang": "Urdu",
+        "q": "قسطوں میں فیس جمع کرانے کا طریقہ کیا ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                28
+            ]
+        ]
+    },
+    {
+        "id": 49,
+        "lang": "Urdu",
+        "q": "کون سی چیزیں یونیورسٹی میں ممنوع ہیں؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                50
+            ]
+        ]
+    },
+    {
+        "id": 50,
+        "lang": "Urdu",
+        "q": "غیر حاضر رہنے پر اندراج کب معطل ہوتا ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                21
+            ]
+        ]
+    },
+    {
+        "id": 51,
+        "lang": "English",
+        "q": "What are the hostel rules for girls?",
+        "gold": []
+    },
+    {
+        "id": 52,
+        "lang": "English",
+        "q": "What is the bus route and transport fee?",
+        "gold": []
+    },
+    {
+        "id": 53,
+        "lang": "English",
+        "q": "What is the weather in Lahore today?",
+        "gold": []
+    },
+    {
+        "id": 54,
+        "lang": "English",
+        "q": "Who won the last cricket world cup?",
+        "gold": []
+    },
+    {
+        "id": 55,
+        "lang": "English",
+        "q": "What are the library timings on Fridays?",
+        "gold": []
+    },
+    {
+        "id": 56,
+        "lang": "Urdu",
+        "q": "ہاسٹل کی فیس کتنی ہے؟",
+        "gold": []
+    },
+    {
+        "id": 57,
+        "lang": "Urdu",
+        "q": "کیفے ٹیریا کا مینو کیا ہے؟",
+        "gold": []
+    },
+    {
+        "id": 58,
+        "lang": "Roman Urdu",
+        "q": "bus ka kiraya kitna hai?",
+        "gold": []
+    },
+    {
+        "id": 59,
+        "lang": "Roman Urdu",
+        "q": "placement office kis din khulta hai?",
+        "gold": []
+    },
+    {
+        "id": 60,
+        "lang": "English",
+        "q": "Can I get a free laptop from the university?",
+        "gold": []
+    }
+]

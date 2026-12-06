@@ -1,0 +1,388 @@
+[
+    {
+        "id": 1,
+        "lang": "English",
+        "q": "What is the minimum attendance required?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                32
+            ]
+        ]
+    },
+    {
+        "id": 2,
+        "lang": "English",
+        "q": "What is the late fee fine for enrolled students?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                27
+            ],
+            [
+                "admission_policy",
+                59
+            ]
+        ]
+    },
+    {
+        "id": 3,
+        "lang": "English",
+        "q": "How is GPA calculated?",
+        "gold": [
+            [
+                "admission_policy",
+                12
+            ],
+            [
+                "handbook_spring_2026",
+                13
+            ]
+        ]
+    },
+    {
+        "id": 4,
+        "lang": "English",
+        "q": "What are the penalties for plagiarism?",
+        "gold": [
+            [
+                "anti_plagiarism_2023",
+                11
+            ],
+            [
+                "anti_plagiarism_2023",
+                12
+            ],
+            [
+                "anti_plagiarism_2023",
+                23
+            ]
+        ]
+    },
+    {
+        "id": 5,
+        "lang": "English",
+        "q": "What is the allowed similarity limit in Turnitin?",
+        "gold": [
+            [
+                "anti_plagiarism_2023",
+                21
+            ],
+            [
+                "anti_plagiarism_2023",
+                24
+            ]
+        ]
+    },
+    {
+        "id": 6,
+        "lang": "English",
+        "q": "Can I freeze a semester?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                20
+            ]
+        ]
+    },
+    {
+        "id": 7,
+        "lang": "English",
+        "q": "What is the scholarship for the first position in MBBS?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                66
+            ]
+        ]
+    },
+    {
+        "id": 8,
+        "lang": "English",
+        "q": "What happens when a student is placed on probation?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                81
+            ]
+        ]
+    },
+    {
+        "id": 9,
+        "lang": "English",
+        "q": "What is the rule for repeating a course?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                21
+            ]
+        ]
+    },
+    {
+        "id": 10,
+        "lang": "English",
+        "q": "What is the drug policy of the university?",
+        "gold": [
+            [
+                "drug_handbook_2026",
+                2
+            ],
+            [
+                "drug_handbook_2026",
+                4
+            ]
+        ]
+    },
+    {
+        "id": 11,
+        "lang": "Roman Urdu",
+        "q": "mid term exam ke rules kya hain?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                13
+            ]
+        ]
+    },
+    {
+        "id": 12,
+        "lang": "Roman Urdu",
+        "q": "semester freeze karne par fee wapas milti hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                20
+            ],
+            [
+                "handbook_spring_2026",
+                27
+            ]
+        ]
+    },
+    {
+        "id": 13,
+        "lang": "Roman Urdu",
+        "q": "credit hour kya hota hai?",
+        "gold": [
+            [
+                "admission_policy",
+                12
+            ],
+            [
+                "handbook_spring_2026",
+                12
+            ]
+        ]
+    },
+    {
+        "id": 14,
+        "lang": "Roman Urdu",
+        "q": "FYP register karne ki kya shart hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                24
+            ]
+        ]
+    },
+    {
+        "id": 15,
+        "lang": "Roman Urdu",
+        "q": "summer session ke rules kya hain?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                22
+            ]
+        ]
+    },
+    {
+        "id": 16,
+        "lang": "Roman Urdu",
+        "q": "admission test mein passing marks kitne hain?",
+        "gold": [
+            [
+                "admission_policy",
+                19
+            ]
+        ]
+    },
+    {
+        "id": 17,
+        "lang": "Roman Urdu",
+        "q": "FATA quota kya hai?",
+        "gold": [
+            [
+                "admission_policy",
+                27
+            ]
+        ]
+    },
+    {
+        "id": 18,
+        "lang": "Roman Urdu",
+        "q": "batch topper scholarship kis ko milti hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                62
+            ]
+        ]
+    },
+    {
+        "id": 19,
+        "lang": "Roman Urdu",
+        "q": "financial assistance scholarship kaise milti hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                64
+            ]
+        ]
+    },
+    {
+        "id": 20,
+        "lang": "Roman Urdu",
+        "q": "campus mein kin cheezon ki ijazat nahi hai?",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                50
+            ]
+        ]
+    },
+    {
+        "id": 21,
+        "lang": "Urdu",
+        "q": "حاضری کی شرط کیا ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                32
+            ]
+        ]
+    },
+    {
+        "id": 22,
+        "lang": "Urdu",
+        "q": "لیٹ فیس کتنی ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                27
+            ],
+            [
+                "admission_policy",
+                59
+            ]
+        ]
+    },
+    {
+        "id": 23,
+        "lang": "Urdu",
+        "q": "سرقہ کی سزا کیا ہے؟",
+        "gold": [
+            [
+                "anti_plagiarism_2023",
+                11
+            ],
+            [
+                "anti_plagiarism_2023",
+                12
+            ],
+            [
+                "anti_plagiarism_2023",
+                23
+            ]
+        ]
+    },
+    {
+        "id": 24,
+        "lang": "Urdu",
+        "q": "جی پی اے کیسے نکالتے ہیں؟",
+        "gold": [
+            [
+                "admission_policy",
+                12
+            ],
+            [
+                "handbook_spring_2026",
+                13
+            ]
+        ]
+    },
+    {
+        "id": 25,
+        "lang": "Urdu",
+        "q": "پروبیشن کیا ہوتا ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                14
+            ],
+            [
+                "handbook_spring_2026",
+                81
+            ]
+        ]
+    },
+    {
+        "id": 26,
+        "lang": "Urdu",
+        "q": "کیا میں سمسٹر فریز کر سکتا ہوں؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                20
+            ]
+        ]
+    },
+    {
+        "id": 27,
+        "lang": "Urdu",
+        "q": "کورس دوبارہ پڑھنے کا کیا قاعدہ ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                21
+            ]
+        ]
+    },
+    {
+        "id": 28,
+        "lang": "Urdu",
+        "q": "ایم بی بی ایس میرٹ اسکالرشپ کیا ہے؟",
+        "gold": [
+            [
+                "handbook_spring_2026",
+                66
+            ]
+        ]
+    },
+    {
+        "id": 29,
+        "lang": "Urdu",
+        "q": "منشیات کی پالیسی کیا ہے؟",
+        "gold": [
+            [
+                "drug_handbook_2026",
+                2
+            ],
+            [
+                "drug_handbook_2026",
+                4
+            ]
+        ]
+    },
+    {
+        "id": 30,
+        "lang": "Urdu",
+        "q": "کیمپس کا پتہ کیا ہے؟",
+        "gold": [
+            [
+                "prospectus_2026",
+                25
+            ]
+        ]
+    }
+]
