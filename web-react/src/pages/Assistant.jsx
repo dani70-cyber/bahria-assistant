@@ -157,16 +157,6 @@ export default function Assistant({ chat, speech, voice, mode, setMode, coreStat
                 <button className="ghost side-close" onClick={() => setPanel(false)}>CLOSE</button>
                 <AICore state={shown} pulse={pulse} mode={mode} preview={preview !== null} />
 
-                <details className="preview">
-                    <summary>Preview core states (dev)</summary>
-                    <div className="preview-btns">
-                        <button className={preview === null ? 'on' : ''} onClick={() => setPreview(null)}>LIVE</button>
-                        {STATES.map(s => (
-                            <button key={s} className={preview === s ? 'on' : ''} onClick={() => setPreview(s)}>{s.toUpperCase()}</button>
-                        ))}
-                    </div>
-                </details>
-
                 <div className="side-card">
                     <small>VOICE</small>
                     <div className="row"><span>Speech input</span><b>{voice.supported ? 'Supported' : 'Not supported'}</b></div>
