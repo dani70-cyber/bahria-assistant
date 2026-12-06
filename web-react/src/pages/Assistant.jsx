@@ -17,6 +17,14 @@ export default function Assistant({ chat, speech, voice, mode, setMode, coreStat
     const [input, setInput] = useState('')
     const [preview, setPreview] = useState(null) // dev: core ki states dekhne ke liye
     const [fakePulse, setFakePulse] = useState(0)
+    const [panel, setPanel] = useState(false)
+
+    useEffect(() => {
+        if (!panel) return
+        const k = e => { if (e.key === 'Escape') setPanel(false) }
+        window.addEventListener('keydown', k)
+        return () => window.removeEventListener('keydown', k)
+    }, [panel])
     const endRef = useRef(null)
     const { messages, busy, stats } = chat
     const kb = useStats(online)
@@ -75,6 +83,7 @@ export default function Assistant({ chat, speech, voice, mode, setMode, coreStat
                             <button className={mode === 'docs' ? 'on' : ''} disabled={busy || voice.listening} onClick={() => setMode('docs')}>OFFICIAL DOCS</button>
                             <button className={mode === 'general' ? 'on' : ''} disabled={busy || voice.listening} onClick={() => setMode('general')}>GENERAL CHAT</button>
                         </div>
+                        <button className="ghost panel-btn" onClick={() => setPanel(true)} aria-expanded={panel}>PANEL</button>
                         <button className="ghost" onClick={() => { speech.stop(); chat.clear() }}>CLEAR CHAT</button>
                     </div>
                 </div>
@@ -144,7 +153,8 @@ export default function Assistant({ chat, speech, voice, mode, setMode, coreStat
                 </form>
             </section>
 
-            <aside className="side">
+            <aside className={'side' + (panel ? ' open' : '')}>
+                <button className="ghost side-close" onClick={() => setPanel(false)}>CLOSE</button>
                 <AICore state={shown} pulse={pulse} mode={mode} preview={preview !== null} />
 
                 <details className="preview">
@@ -189,6 +199,7 @@ export default function Assistant({ chat, speech, voice, mode, setMode, coreStat
 
                 <KnowledgeCard kb={kb} />
             </aside>
+            {panel && <div className="scrim side-scrim" onClick={() => setPanel(false)} />}
         </div>
     )
 }

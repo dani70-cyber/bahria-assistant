@@ -1,18 +1,18 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import Assistant from './pages/Assistant'
+import Documents from './pages/Documents'
 import History from './pages/History'
 import About from './pages/About'
-import Documents from './pages/Documents'
 import { useChat } from './hooks/useChat'
 import { useSpeech } from './hooks/useSpeech'
 import { useVoice } from './hooks/useVoice'
 
 const NAV = [
-  { id: 'assistant', label: 'Assistant', icon: '◉' },
-  { id: 'documents', label: 'Documents', icon: '▤' },
-  { id: 'history', label: 'History', icon: '◷' },
-  { id: 'about', label: 'About', icon: 'ⓘ' },
+  { id: 'assistant', label: 'Assistant', icon: '\u25C9' },
+  { id: 'documents', label: 'Documents', icon: '\u25A4' },
+  { id: 'history', label: 'History', icon: '\u25F7' },
+  { id: 'about', label: 'About', icon: '\u24D8' },
 ]
 
 function greeting(d) {
@@ -25,6 +25,7 @@ function greeting(d) {
 export default function App() {
   const [page, setPage] = useState('assistant')
   const [collapsed, setCollapsed] = useState(false)
+  const [navOpen, setNavOpen] = useState(false)
   const [now, setNow] = useState(new Date())
   const [online, setOnline] = useState(null)
   const [mode, setMode] = useState('docs')
@@ -59,12 +60,23 @@ export default function App() {
     return () => { alive = false; clearInterval(t) }
   }, [])
 
+  // Mobile drawer: Escape se band
+  useEffect(() => {
+    if (!navOpen) return
+    const k = e => { if (e.key === 'Escape') setNavOpen(false) }
+    window.addEventListener('keydown', k)
+    return () => window.removeEventListener('keydown', k)
+  }, [navOpen])
+
+  const go = id => { setPage(id); setNavOpen(false) }
+
   return (
     <div className="shell">
-      <aside className={`sidebar ${collapsed ? 'collapsed' : ''}`}>
+      <aside className={`sidebar${collapsed ? ' collapsed' : ''}${navOpen ? ' open' : ''}`}>
         <div className="brand">
           <span className="brand-mark">BU</span>
-          {!collapsed && <span className="brand-name">BUAi</span>}
+          <span className="brand-name">BUAi</span>
+          <button className="nav-close" onClick={() => setNavOpen(false)} aria-label="Close menu">{'\u00D7'}</button>
         </div>
 
         <nav>
@@ -72,12 +84,12 @@ export default function App() {
             <button
               key={n.id}
               className={`nav-item ${page === n.id ? 'active' : ''}`}
-              onClick={() => setPage(n.id)}
+              onClick={() => go(n.id)}
               title={n.label}
               aria-current={page === n.id ? 'page' : undefined}
             >
               <span className="nav-icon">{n.icon}</span>
-              {!collapsed && <span>{n.label}</span>}
+              <span className="nav-label">{n.label}</span>
             </button>
           ))}
         </nav>
@@ -85,27 +97,37 @@ export default function App() {
         <div className="sidebar-foot">
           <div className="status-card">
             <span className={`dot ${online === null ? 'wait' : online ? 'on' : 'off'}`} />
-            {!collapsed && (
-              <span>{online === null ? 'Checking...' : online ? 'Backend online' : 'Backend offline'}</span>
-            )}
+            <span className="status-text">
+              {online === null ? 'Checking...' : online ? 'Backend online' : 'Backend offline'}
+            </span>
           </div>
           <button
             className="collapse-btn"
             onClick={() => setCollapsed(c => !c)}
             aria-label="Toggle sidebar"
           >
-            {collapsed ? '»' : '«'}
+            {collapsed ? '\u00BB' : '\u00AB'}
           </button>
         </div>
       </aside>
 
+      {navOpen && <div className="scrim nav-scrim" onClick={() => setNavOpen(false)} />}
+
       <main className="main">
         <header className="topbar">
-          <div>
-            <h1>{greeting(now)}, Daniyal</h1>
-            <p className="muted">
-              {now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
-            </p>
+          <div className="topbar-l">
+            <button
+              className="menu-btn"
+              onClick={() => setNavOpen(true)}
+              aria-label="Open menu"
+              aria-expanded={navOpen}
+            >{'\u2630'}</button>
+            <div className="greet">
+              <h1>{greeting(now)}, Daniyal</h1>
+              <p className="muted">
+                {now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+              </p>
+            </div>
           </div>
           <div className="clock">{now.toLocaleTimeString()}</div>
         </header>

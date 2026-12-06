@@ -191,3 +191,13 @@
 .doc-skel i:nth-child(1) { width: 30%; }
 .doc-skel i:nth-child(2) { width: 80%; height: 14px; }
 .doc-skel i:nth-child(3) { width: 50%; }
+
+/* Phase F: responsive pages */
+.doc-grid { grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
+@media (max-width: 768px) { .search { font-size: 16px; } }
+@media (max-width: 480px) {
+  .page-head h2 { font-size: 19px; }
+  .info-card { padding: 14px; }
+  .hist-open { padding: 10px; }
+  .confirm { flex-wrap: wrap; }
+}
