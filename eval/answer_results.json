@@ -1,0 +1,542 @@
+[
+ {
+  "id": 1,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 3.53,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 2,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.74,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 3,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.42,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 4,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.51,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 5,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.68,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 6,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.63,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 7,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.67,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 8,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.52,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 9,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.93,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 10,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.9,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 11,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.79,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 12,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.54,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 13,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.25,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 14,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.28,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 15,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.61,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 16,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.43,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 17,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.21,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 18,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.97,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 19,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": false,
+  "not_found": false,
+  "sec": 2.24,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 20,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": false,
+  "not_found": false,
+  "sec": 2.33,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 21,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.77,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 22,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.62,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 23,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.82,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 24,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.44,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 25,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.19,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 26,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.87,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 27,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.73,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 28,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.01,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 29,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.87,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 30,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.66,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 31,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.48,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 32,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.77,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 33,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.55,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 34,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.67,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 35,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.51,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 36,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.76,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 37,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.66,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 38,
+  "lang": "English",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.63,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 39,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.65,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 40,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.67,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 41,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.17,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 42,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.77,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 43,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.13,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 44,
+  "lang": "Roman Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.68,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 45,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.1,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 46,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.66,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 47,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.86,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 48,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.11,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 49,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 2.76,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 50,
+  "lang": "Urdu",
+  "gold": true,
+  "cite_hit": true,
+  "not_found": false,
+  "sec": 1.4,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 51,
+  "lang": "English",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 1.63,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 52,
+  "lang": "English",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 1.64,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 53,
+  "lang": "English",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 2.95,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 54,
+  "lang": "English",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 1.64,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 55,
+  "lang": "English",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 3.07,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 56,
+  "lang": "Urdu",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 2.16,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 57,
+  "lang": "Urdu",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 1.73,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 58,
+  "lang": "Roman Urdu",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 1.77,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 59,
+  "lang": "Roman Urdu",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 2.15,
+  "model": "gemini/gemini-3.5-flash-lite"
+ },
+ {
+  "id": 60,
+  "lang": "English",
+  "gold": false,
+  "cite_hit": null,
+  "not_found": true,
+  "sec": 1.79,
+  "model": "gemini/gemini-3.5-flash-lite"
+ }
+]

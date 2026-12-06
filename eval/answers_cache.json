@@ -1,0 +1,1682 @@
+{
+ "1": {
+  "jawab": "The minimum attendance required is 75 percent of the total contact hours in a subject or course of study [handbook_spring_2026, p32]. Students must ensure a minimum attendance of 75 percent of contact hours in each course [admission_policy, p59].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 6,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    32
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    32
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    32
+   ]
+  ],
+  "seconds": 3.53
+ },
+ "2": {
+  "jawab": "For the first 7 days, the late fee fine is Rs 60 per day [handbook_spring_2026, p27] or Rs 50 per day [admission_policy, p59]. For the next 15 days, it is Rs 120 per day [handbook_spring_2026, p27] or Rs 100 per day [admission_policy, p59]. For the following 7 days, it is Rs 220 per day [handbook_spring_2026, p27] or Rs 200 per day [admission_policy, p59]. After this period, admission or registration may be cancelled and re-admission requires the full admission fee [handbook_spring_2026, p27], [admission_policy, p59].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 9,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    27
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    19
+   ],
+   [
+    "handbook_spring_2026",
+    100
+   ],
+   [
+    "handbook_spring_2026",
+    89
+   ]
+  ],
+  "seconds": 1.74
+ },
+ "3": {
+  "jawab": "GPA is calculated as the sum of grade points multiplied by credit hours of all credit courses, divided by the total credit hours taken in a semester [admission_policy, p12]. Alternatively, it is calculated as the summation of credit hours multiplied by grade points divided by the sum of credit hours [handbook_spring_2026, p80].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "handbook_spring_2026",
+    13
+   ],
+   [
+    "admission_policy",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    81
+   ],
+   [
+    "handbook_spring_2026",
+    61
+   ]
+  ],
+  "seconds": 1.42
+ },
+ "4": {
+  "jawab": "There are three types of plagiarism penalties: major, moderate, and minor penalty [anti_plagiarism_2023, p23]. The penalty rises with the severity and repeat of the offense [anti_plagiarism_2023, p11].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 6,
+  "sources": [
+   [
+    "anti_plagiarism_2023",
+    11
+   ],
+   [
+    "anti_plagiarism_2023",
+    23
+   ],
+   [
+    "anti_plagiarism_2023",
+    24
+   ],
+   [
+    "anti_plagiarism_2023",
+    23
+   ],
+   [
+    "anti_plagiarism_2023",
+    6
+   ]
+  ],
+  "seconds": 1.51
+ },
+ "5": {
+  "jawab": "Plagiarism is not allowed at all, but HEC allows the similarity index up to 19 percent [anti_plagiarism_2023, p24]. Less than 5 percent from a single source is allowed [anti_plagiarism_2023, p24]. The similarity in the findings and conclusion section should not be more than 9 percent [anti_plagiarism_2023, p21].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "anti_plagiarism_2023",
+    24
+   ],
+   [
+    "anti_plagiarism_2023",
+    21
+   ],
+   [
+    "anti_plagiarism_2023",
+    21
+   ],
+   [
+    "anti_plagiarism_2023",
+    13
+   ],
+   [
+    "anti_plagiarism_2023",
+    12
+   ]
+  ],
+  "seconds": 1.68
+ },
+ "6": {
+  "jawab": "Yes, you are allowed to freeze your semester due to illness or circumstances beyond your control by submitting a written application on the prescribed form [handbook_spring_2026, p20]. You may freeze the semester before the start of the session or anytime during the course until three weeks before the final examination [handbook_spring_2026, p20].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    27
+   ]
+  ],
+  "seconds": 1.63
+ },
+ "7": {
+  "jawab": "The scholarship for the 1st position in MBBS is a lump sum of Rs. 100,000. [handbook_spring_2026, p66]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 4,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    66
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "prospectus_2026",
+    31
+   ],
+   [
+    "prospectus_2026",
+    33
+   ]
+  ],
+  "seconds": 1.67
+ },
+ "8": {
+  "jawab": "When placed on probation, a student is given a warning when their performance falls below the minimum GPA or CGPA requirement [handbook_spring_2026, p14]. After each probation, a formal warning letter is issued by the concerned HOD [handbook_spring_2026, p81]. If placed on a 2nd consecutive probation, the student must not register for a new course or semester without prior approval [handbook_spring_2026, p81].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 2,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    81
+   ],
+   [
+    "handbook_spring_2026",
+    81
+   ],
+   [
+    "handbook_spring_2026",
+    14
+   ],
+   [
+    "handbook_spring_2026",
+    81
+   ],
+   [
+    "handbook_spring_2026",
+    81
+   ]
+  ],
+  "seconds": 1.52
+ },
+ "9": {
+  "jawab": "Students may repeat a course if the grade obtained is C+ or less [handbook_spring_2026, p21]. The highest grade achieved is used for CGPA, and all attempts are shown on the transcript [handbook_spring_2026, p21]. An application must be submitted to the HoD, who decides on the approval [handbook_spring_2026, p21]. The course runs only with a minimum class strength of ten students and teacher availability [handbook_spring_2026, p21].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    19
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    24
+   ]
+  ],
+  "seconds": 1.93
+ },
+ "10": {
+  "jawab": "Bahria University enforces a zero-tolerance policy against the use, possession, sale, distribution, or facilitation of recreational drugs, narcotics, psychoactive substances, tobacco (including vaping), and alcohol [drug_handbook_2026, p2]. This policy applies to university premises and all university-related activities [drug_handbook_2026, p2]. It is based on the HEC Policy-2021 and BU Academic Rules-2024, Chapter 14 [drug_handbook_2026, p2].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "drug_handbook_2026",
+    4
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "admission_policy",
+    9
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "admission_policy",
+    10
+   ]
+  ],
+  "seconds": 1.9
+ },
+ "11": {
+  "jawab": "Mid-Term Exam 90 minutes ka hota hai [handbook_spring_2026, p13]. Iski weightage programme ke mutabiq 20%, 25% ya 30% hoti hai [hand_spring_2026, p13]. Fee ya fine ke defaulters ko Mid-Term Exam ki ijazat nahi milti [handbook_spring_2026, p114].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 2,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    13
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    41
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    19
+   ]
+  ],
+  "seconds": 1.79
+ },
+ "12": {
+  "jawab": "Ji han, semester freeze karne par fee wapas ya adjust ho sakti hai. [handbook_spring_2026, p20] Agar pehle hafte mein freeze karein toh poori fee wapas ya adjust hoti hai, aur 15 din ke andar freeze karne par adhi fee milti hai. [handbook_spring_2026, p20] 15vein din ke baad freeze karne par koi fee refund ya adjust nahi hoti. [handbook_spring_2026, p20]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 7,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    27
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ]
+  ],
+  "seconds": 1.54
+ },
+ "13": {
+  "jawab": "Credit Hour educational credit napnay ki unit hai [handbook_spring_2026, p12]. Iska matlab aam tor par 16 haftay tak chalnay wala haftay ka aik period hota hai [admission_policy, p12]. Yeh aik credit hour course ko 16 contact hours ke barabar banata hai [handbook_spring_2026, p12]. Practical ya laboratory work ke liye lab credit hour 3 contact hours ke barabar hota hai [handbook_spring_2026, p12], jabkay admission policy ke mutabiq yeh program ki noiyat ke hisab se 32 ya 48 contact hours bhi ho sakta hai [admission_policy, p12].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 4,
+  "sources": [
+   [
+    "admission_policy",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    25
+   ],
+   [
+    "admission_policy",
+    12
+   ]
+  ],
+  "seconds": 2.25
+ },
+ "14": {
+  "jawab": "FYP register karne ke liye yeh shart hai ke student ne 6th semester tak kam az kam 80 credit hours clear kiye hon [handbook_spring_2026, p24].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    24
+   ],
+   [
+    "handbook_spring_2026",
+    24
+   ],
+   [
+    "handbook_spring_2026",
+    18
+   ],
+   [
+    "admission_policy",
+    33
+   ],
+   [
+    "handbook_spring_2026",
+    24
+   ]
+  ],
+  "seconds": 2.28
+ },
+ "15": {
+  "jawab": "Summer session fail courses dobara parhne aur B se kam grades behtar karne ke liye hota hai [handbook_spring_2026, p22]. Is mein ziyada se ziyada do courses register kar sakte hain, aur teesra course HCU ki ijazat se mil sakta hai [handbook_spring_2026, p22]. Aik baar course register hojaye toh koi fees wapas nahi ki jaye gi [handbook_spring_2026, p27]. Baqi campuses ke students bhi parent campus ke zariye register kar sakte hain [handbook_spring_2026, p22].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    27
+   ],
+   [
+    "admission_policy",
+    13
+   ],
+   [
+    "admission_policy",
+    16
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    22
+   ]
+  ],
+  "seconds": 1.61
+ },
+ "16": {
+  "jawab": "Undergraduate programs ke liye admission test mein passing marks 33% hain [admission_policy, p19]. Postgraduate programs ke liye passing marks 50% hain [admission_policy, p19]. PhD test ke liye passing marks 60% hain [admission_policy, p19].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "admission_policy",
+    19
+   ],
+   [
+    "admission_policy",
+    20
+   ],
+   [
+    "admission_policy",
+    19
+   ],
+   [
+    "admission_policy",
+    47
+   ],
+   [
+    "admission_policy",
+    20
+   ]
+  ],
+  "seconds": 1.43
+ },
+ "17": {
+  "jawab": "FATA ke liye ek percent quota hai [admission_policy, p27]. Is quota ke liye attested domicile hona lazmi hai [admission_policy, p27]. Candidates ko online apply karna hoga aur admission test mein bhi appear hona parega [admission_policy, p27].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "admission_policy",
+    27
+   ],
+   [
+    "admission_policy",
+    24
+   ],
+   [
+    "admission_policy",
+    26
+   ],
+   [
+    "admission_policy",
+    24
+   ],
+   [
+    "admission_policy",
+    25
+   ]
+  ],
+  "seconds": 2.21
+ },
+ "18": {
+  "jawab": "Batch topper scholarship undergraduate programs mein pehli teen positions lene walay top scorer students ko milti hai [handbook_spring_2026, p62]. Post-graduate programs mein yeh scholarship pehli do positions lene walay top scorers ko milti hai [handbook_spring_2026, p62]. Non-engineering programs ke liye minimum GPA 3.75 aur engineering aur computing programs ke liye minimum GPA 3.60 hona lazmi hai [prospectus_2026, p31].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 5,
+  "sources": [
+   [
+    "prospectus_2026",
+    31
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "prospectus_2026",
+    33
+   ],
+   [
+    "handbook_spring_2026",
+    66
+   ]
+  ],
+  "seconds": 1.97
+ },
+ "19": {
+  "jawab": "Financial Assistance Scholarship zaroorat mand aur financially weak students ko milti hai jo apni parhai ke akhrajaat uthanay mein mushkil mehsoos karte hain [prospectus_2026, p32]. New intake aur pehle se enrolled students dono eligibility criteria poora karne par apply kar sakte hain [prospectus_2026, p32]. Low-income background wale students, physical disability wale students, aur kam tarqqi yafta ilaqon ke students ko preference di jati hai [prospectus_2026, p32].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "prospectus_2026",
+    32
+   ],
+   [
+    "handbook_spring_2026",
+    63
+   ],
+   [
+    "handbook_spring_2026",
+    63
+   ],
+   [
+    "handbook_spring_2026",
+    64
+   ],
+   [
+    "handbook_spring_2026",
+    59
+   ]
+  ],
+  "seconds": 2.24
+ },
+ "20": {
+  "jawab": "Campus mein kisi bhi qisam ka hathiyar lana, nasha ya alcohol istemal karna ya tobacco products lana mana hai [handbook_spring_2026, p114]. Iske ilawa campus mein bina ijazat ke koi gathering ya procession karna aur unfair means ya exams mein malpractice karna bhi sakht mana hai [handbook_spring_2026, p114].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "prospectus_2026",
+    51
+   ],
+   [
+    "drug_handbook_2026",
+    5
+   ],
+   [
+    "handbook_spring_2026",
+    103
+   ]
+  ],
+  "seconds": 2.33
+ },
+ "21": {
+  "jawab": "ططالبات کے لیے ضروری ہے کہ وہ کسی بھی مضمون میں کل رابطہ اوقات کا کم از کم 75 فیصد حاضر رہیں۔ [handbook_spring_2026, p32] اس شرط کو پورا نہ کرنے والے طلباء کو فائنل امتحان میں بیٹھنے کی اجازت نہیں دی جاتی۔ [handbook_spring_2026, p32]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 6,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    32
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    32
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ]
+  ],
+  "seconds": 1.77
+ },
+ "22": {
+  "jawab": "لیٹ فیس پہلے 7 دن کے لیے 60 روپے روزانہ ہینڈ بک کے مطابق ہے [handbook_spring_2026, p27]۔\nداخلہ پالیسی کے مطابق پہلے 7 دن کے لیے فیس 50 روپے روزانہ ہے [admission_policy, p59]۔\nاگلے 15 دنوں کے لیے جرمانہ 120 روپے روزانہ [handbook_spring_2026, p27] یا 100 روپے روزانہ ہے [admission_policy, p59]۔",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 10,
+  "sources": [
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    27
+   ],
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "handbook_spring_2026",
+    70
+   ],
+   [
+    "admission_policy",
+    12
+   ]
+  ],
+  "seconds": 1.62
+ },
+ "23": {
+  "jawab": "سرقہ کی سزائیں جرم کی نوعیت اور تکرار کے لحاظ سے مختلف ہوتی ہیں [anti_plagiarism_2023, p11]۔ طلباء کے لیے بڑی سزاؤں میں ادارے سے اخراج یا دو سمسٹرز کے لیے پڑھائی معطل کرنا شامل ہے [anti_plagiarism_2023, p12]۔ عملے کے لیے بڑی سزاؤں میں ملازمت سے برطرفی اور plagiarized مواد کی بنیاد پر ملنے والے فوائد کی واپسی شامل ہے [anti_plagiarism_2023, p12]۔",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 6,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    54
+   ],
+   [
+    "anti_plagiarism_2023",
+    11
+   ],
+   [
+    "anti_plagiarism_2023",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    39
+   ],
+   [
+    "drug_handbook_2026",
+    3
+   ]
+  ],
+  "seconds": 1.82
+ },
+ "24": {
+  "jawab": "جی پی اے کا حساب تمام کریڈٹ کورسز کے گریڈ پوائنٹس اور کریڈٹ آورز کے مجموعے کو کل کریڈٹ آورز پر تقسیم کر کے لگایا جاتا ہے [admission_policy, p12]. اس کا فارمولا کل کریڈٹ آورز ضرب گریڈ پوائنٹ کا مجموعہ تقسیم کل کریڈٹ آورز ہے [handbook_spring_2026, p80].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "admission_policy",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    13
+   ],
+   [
+    "handbook_spring_2026",
+    12
+   ],
+   [
+    "admission_policy",
+    12
+   ]
+  ],
+  "seconds": 1.44
+ },
+ "25": {
+  "jawab": "پروبیشن ایک ایسی تنبیہ ہے جو اس طالب علم کو دی جاتی ہے جس کی کارکردگی پہلے سمسٹر میں کم سے کم جی پی اے یا اس کے بعد کے سمسٹرز میں کم سے کم سی جی پی اے کے یونیورسٹی کے معیار سے گر جائے [handbook_spring_2026, p14]. یہ اس وقت بھی لگایا جاتا ہے جب کوئی طالب علم پروگرام کے لیے مقررہ کم سے کم سی جی پی اے حاصل کرنے میں ناکام ہو جائے [handbook_spring_2026, p81].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 2,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    14
+   ],
+   [
+    "anti_plagiarism_2023",
+    6
+   ],
+   [
+    "handbook_spring_2026",
+    37
+   ],
+   [
+    "handbook_spring_2026",
+    69
+   ],
+   [
+    "handbook_spring_2026",
+    17
+   ]
+  ],
+  "seconds": 2.19
+ },
+ "26": {
+  "jawab": "جی ہاں، آپ بیماری یا قابو سے باہر حالات کی وجہ سے مقررہ فارم پر تحریری درخواست دے کر سمسٹر فریز کر سکتے ہیں۔ [handbook_spring_2026, p20] آپ پچھلے سمسٹر کا فائنل امتحان پاس کرنے کے بعد سیشن شروع ہونے سے پہلے بغیر فیس دیے سمسٹر فریز کر سکتے ہیں۔ [handbook_spring_2026, p20] اس کے علاوہ فائنل امتحان شروع ہونے سے تین ہفتے پہلے تک کسی بھی وقت سمسٹر فریز کرنے کی اجازت ہے۔ [handbook_spring_2026, p20]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ],
+   [
+    "handbook_spring_2026",
+    27
+   ]
+  ],
+  "seconds": 1.87
+ },
+ "27": {
+  "jawab": "طالب علم اس کورس کو دوبارہ پڑھ سکتے ہیں جس میں گریڈ سی پلس یا اس سے کم ہو۔ [handbook_spring_2026, p21] سی جی پی اے کے لیے سب سے زیادہ حاصل کردہ گریڈ استعمال ہوتا ہے اور تمام کوششیں ٹرانسکرپٹ پر دکھائی جاتی ہیں۔ [handbook_spring_2026, p21] اس کے لیے مقررہ فارم پر ایچ او ڈی کو درخواست دینی ہوتی ہے اور کورس صرف دس طلباء کی کم از کم تعداد اور استاد کی دستیابی پر چلتا ہے۔ [handbook_spring_2026, p21]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    22
+   ],
+   [
+    "handbook_spring_2026",
+    15
+   ],
+   [
+    "handbook_spring_2026",
+    20
+   ]
+  ],
+  "seconds": 1.73
+ },
+ "28": {
+  "jawab": "ایم بی بی ایس کے طلباء کے لیے میرٹ اسکالرشپ سالانہ امتحانات کے نتائج کی بنیاد پر دی جاتی ہے، ماسوائے فائنل پروفیشنل امتحان کے [handbook_spring_2026, p66].\nپہلی پوزیشن حاصل کرنے والے کو ایک لاکھ روپے، دوسری پوزیشن والے کو پچہتر ہزار روپے اور تیسری پوزیشن والے کو پچاس ہزار روپے ملتے ہیں [handbook_spring_2026, p66].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 4,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    66
+   ],
+   [
+    "prospectus_2026",
+    33
+   ],
+   [
+    "prospectus_2026",
+    31
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ]
+  ],
+  "seconds": 2.01
+ },
+ "29": {
+  "jawab": "بہر یونیورسٹی منشیات، تمباکو (بشمول ویپنگ) اور الکوحل کے استعمال، قبضے، فروخت اور تقسیم پر زیرو ٹالیرنس کی پالیسی رکھتی ہے [drug_handbook_2026, p2]۔ یہ پالیسی ایچ ای سی پالیسی 2021 اور بی یو اکیڈمک رولز 2024 کے باب 14 پر مبنی ہے [drug_handbook_2026, p2]۔ اس پالیسی کا مقصد طلباء کی صحت، حفاظت اور تعلیمی مستقبل کا تحفظ کرنا ہے [drug_handbook_2026, p2]۔",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "drug_handbook_2026",
+    3
+   ],
+   [
+    "drug_handbook_2026",
+    3
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ]
+  ],
+  "seconds": 1.87
+ },
+ "30": {
+  "jawab": "لاہور کیمپس کا پتہ 47 سی، سوک سینٹر، جوہر ٹاؤن لاہور ہے [prospectus_2026, p25].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "drug_handbook_2026",
+    5
+   ],
+   [
+    "handbook_spring_2026",
+    103
+   ],
+   [
+    "anti_plagiarism_2023",
+    8
+   ],
+   [
+    "handbook_spring_2026",
+    111
+   ],
+   [
+    "handbook_spring_2026",
+    97
+   ]
+  ],
+  "seconds": 1.66
+ },
+ "31": {
+  "jawab": "The grade point for a B+ grade in Bachelors programs is 3.33 [handbook_spring_2026, p80].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 12,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "admission_policy",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    15
+   ],
+   [
+    "admission_policy",
+    12
+   ]
+  ],
+  "seconds": 2.48
+ },
+ "32": {
+  "jawab": "Grade A is given for 85% and above in the Bachelors level programs [handbook_spring_2026, p80]. It corresponds to a grade point of 4.00 [handbook_spring_2026, p80].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 12,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    85
+   ],
+   [
+    "handbook_spring_2026",
+    86
+   ],
+   [
+    "handbook_spring_2026",
+    85
+   ],
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "admission_policy",
+    12
+   ]
+  ],
+  "seconds": 1.77
+ },
+ "33": {
+  "jawab": "The prize money for the second position in the MBBS merit scholarship is Rs. 75,000 [handbook_spring_2026, p66].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 7,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    66
+   ],
+   [
+    "prospectus_2026",
+    31
+   ],
+   [
+    "prospectus_2026",
+    33
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ]
+  ],
+  "seconds": 1.55
+ },
+ "34": {
+  "jawab": "HEC allows the similarity index up to 19% [anti_plagiarism_2023, p24]. Less than 5% from a single source is allowed [anti_plagiarism_2023, p24]. Similarity in the findings and conclusion section should not be more than 9% [anti_plagiarism_2023, p21].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 15,
+  "sources": [
+   [
+    "anti_plagiarism_2023",
+    24
+   ],
+   [
+    "anti_plagiarism_2023",
+    21
+   ],
+   [
+    "anti_plagiarism_2023",
+    21
+   ],
+   [
+    "anti_plagiarism_2023",
+    13
+   ],
+   [
+    "anti_plagiarism_2023",
+    12
+   ]
+  ],
+  "seconds": 1.67
+ },
+ "35": {
+  "jawab": "Students must register for at least 9 credit hours per semester [handbook_spring_2026, p18]. An exception is made for the final semester [handbook_spring_2026, p18].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    18
+   ],
+   [
+    "handbook_spring_2026",
+    13
+   ],
+   [
+    "handbook_spring_2026",
+    14
+   ],
+   [
+    "handbook_spring_2026",
+    18
+   ],
+   [
+    "handbook_spring_2026",
+    25
+   ]
+  ],
+  "seconds": 1.51
+ },
+ "36": {
+  "jawab": "For undergraduate 4 year programs, the credit hours range from a minimum of 124 to a maximum of 140 [handbook_spring_2026, p25]. For undergraduate 5 year programs, the credit hours range from a minimum of 160 to a maximum of 180 [handbook_spring_2026, p25]. MS or MPhil programs require a minimum of 30 and a maximum of 36 credit hours [handbook_spring_2026, p25]. PhD programs require a fixed 54 credit hours, while PhD Psychology requires 75 credit hours [handbook_spring_2026, p25].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 9,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    25
+   ],
+   [
+    "handbook_spring_2026",
+    86
+   ],
+   [
+    "handbook_spring_2026",
+    12
+   ],
+   [
+    "admission_policy",
+    12
+   ],
+   [
+    "admission_policy",
+    12
+   ]
+  ],
+  "seconds": 1.76
+ },
+ "37": {
+  "jawab": "A student can ask for rechecking after seeing the answer sheet in the pre-notified time slot [handbook_spring_2026, p41]. Missing this slot causes the student to lose the right to see the answer sheet, but they may still ask for rechecking [handbook_spring_2026, p41]. Rechecking implies that all answers marked and the total are correct [handbook_spring_2026, p41]. There is a rechecking fee decided by the CU [handbook_spring_2026, p41].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 2,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    41
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ]
+  ],
+  "seconds": 1.66
+ },
+ "38": {
+  "jawab": "If an answer sheet for the Mid-Term or Final Exam is damaged or lost, the student shall be given the options to accept average marks or retake the examination [handbook_spring_2026, p42]. The same principle, suitably modified, applies in case of lost or damaged answer sheets for tests, quizzes, assignments, etc [handbook_spring_2026, p42].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 2,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    41
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ]
+  ],
+  "seconds": 1.63
+ },
+ "39": {
+  "jawab": "Extremely deserving cases ko DG BUHS ki taraf se fee do installments mein jama karwane ki ijazat mil sakti hai [handbook_spring_2026, p28]. Yeh sahulat fresh intake students ke liye nahi hai [handbook_spring_2026, p28]. Pehli installment classes shuru hone se pehle ya due date tak deni hoti hai [handbook_spring_2026, p28]. Dusri installment ki deadline DG BUHS tay karte hain jo kisi bhi sorat mein 31st May se pehle ya us taq ho gi [handbook_spring_2026, p28].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    28
+   ],
+   [
+    "handbook_spring_2026",
+    71
+   ],
+   [
+    "handbook_spring_2026",
+    74
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    26
+   ]
+  ],
+  "seconds": 1.65
+ },
+ "40": {
+  "jawab": "Jab student kisi course ke liye due date tak register nahi karta aur na hi 15 din ke andar semester freeze karta hai, toh woh absent tasawwur hota hai aur uski enrolment suspend ho jati hai [handbook_spring_2026, p21].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "admission_policy",
+    12
+   ],
+   [
+    "handbook_spring_2026",
+    17
+   ],
+   [
+    "admission_policy",
+    19
+   ]
+  ],
+  "seconds": 1.67
+ },
+ "41": {
+  "jawab": "Exam hall mein jism par koi bhi likhai honay ko cheating samjha jata hai jis ki saza paper ki mansiyati aur disciplinary action hoti hai. [handbook_spring_2026, p114] Proxy candidate ki soorat mein university se registration cancel kar di jati hai. [handbook_spring_2026, p114]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 9,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    13
+   ]
+  ],
+  "seconds": 2.17
+ },
+ "42": {
+  "jawab": "Agar campus kisi request ya query ko handle na kar sakay, toh aap call ya email ke zariye Directorate of Student Affairs, BU Head Office se rabta kar sakte hain [handbook_spring_2026, p111].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    111
+   ],
+   [
+    "handbook_spring_2026",
+    92
+   ],
+   [
+    "drug_handbook_2026",
+    5
+   ],
+   [
+    "prospectus_2026",
+    38
+   ],
+   [
+    "handbook_spring_2026",
+    75
+   ]
+  ],
+  "seconds": 1.77
+ },
+ "43": {
+  "jawab": "Admission ke liye original documents aur do sets attested copies chahiye jaise SSC, HSSC, Bachelor's aur Master's marksheets, aur CNIC [admission_policy, p46]. Iske ilawa zaroorat ke mutabiq GRE ya GAT test score aur work experience ka proof bhi lana hota hai [admission_policy, p46]. O/A level candidates ko IBCC se equivalence certificate bhi lana hoga [admission_policy, p53].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "admission_policy",
+    53
+   ],
+   [
+    "admission_policy",
+    37
+   ],
+   [
+    "admission_policy",
+    48
+   ],
+   [
+    "admission_policy",
+    46
+   ],
+   [
+    "admission_policy",
+    45
+   ]
+  ],
+  "seconds": 2.13
+ },
+ "44": {
+  "jawab": "Admission merit list entrance test, academic record aur interview kee bunyad par banti hai [handbook_spring_2026, p16]. Final merit list mein entry test result, academic eligibility, qualification marks, admission test score aur interview ya discussion forum ki performance shamil hoti hai [admission_policy, p20]. Disabled ya less developed regions quota ke liye final merit list ki formulation procedure mein initial merit standing aur proficiency & trial assessment ki weightage shamil hoti hai [admission_policy, p26].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 5,
+  "sources": [
+   [
+    "admission_policy",
+    26
+   ],
+   [
+    "admission_policy",
+    33
+   ],
+   [
+    "handbook_spring_2026",
+    60
+   ],
+   [
+    "admission_policy",
+    51
+   ],
+   [
+    "prospectus_2026",
+    30
+   ]
+  ],
+  "seconds": 1.68
+ },
+ "45": {
+  "jawab": "طلبا کے لیے آخری سمسٹر کے علاوہ ہر سمسٹر میں کم از کم 9 کریڈٹ آورز کے لیے رجسٹر ہونا لازمی ہے۔ [handbook_spring_2026, p18]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    18
+   ],
+   [
+    "handbook_spring_2026",
+    79
+   ],
+   [
+    "handbook_spring_2026",
+    62
+   ],
+   [
+    "handbook_spring_2026",
+    25
+   ],
+   [
+    "admission_policy",
+    49
+   ]
+  ],
+  "seconds": 2.1
+ },
+ "46": {
+  "jawab": "اگر امتحان کی جوابی کاپی گم یا خراب ہو جائے تو طالب علم کو اوسط نمبر قبول کرنے یا دوبارہ امتحان دینے کا اختیار دیا جاتا ہے [handbook_spring_2026, p42].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ]
+  ],
+  "seconds": 1.66
+ },
+ "47": {
+  "jawab": "بی یو ایڈമിഷন ٹیسٹ پاس کرنے کے لیے انڈرگریجویٹ پروگرامز میں ۳۳ فیصد، پوسٹ گریجویٹ میں ۵۰ فیصد اور پی ایچ ڈی میں ۶۰ فیصد نمبر لازمی ہیں۔ [admission_policy, p19]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "admission_policy",
+    19
+   ],
+   [
+    "admission_policy",
+    47
+   ],
+   [
+    "handbook_spring_2026",
+    16
+   ],
+   [
+    "admission_policy",
+    16
+   ],
+   [
+    "handbook_spring_2026",
+    81
+   ]
+  ],
+  "seconds": 1.86
+ },
+ "48": {
+  "jawab": "بی یو ایچ ایس کے انتہائی مستحق طلبا کے لیے فیس کی ادائیگی دو قسطوں میں کی جا سکتی ہے جس کی اجازت ڈی جی بی یو ایچ ایس دیتے ہیں [handbook_spring_2026, p28]۔ پہلی قسط کلاسیں شروع ہونے سے پہلے یا مقررہ تاریخ تک ادا کرنا ہوگی [handbook_spring_2026, p28]۔ دوسری قسط کا فیصلہ ڈی جی بی یو ایچ ایس کریں گے اور ادائیگی کی آخری تاریخ اکتیس مئی یا اس سے پہلے ہوگی [handbook_spring_2026, p28]۔ نئے داخل ہونے والے طلبا پر فیس قسطوں کی یہ سہولت لاگو نہیں ہوتی [handbook_spring_2026, p28]۔",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    28
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    71
+   ]
+  ],
+  "seconds": 2.11
+ },
+ "49": {
+  "jawab": "طلباء کے لیے کیمپس میں یا اس کے قریب الکوحل، نشہ آور ادویات، اور ممنوعہ علاقوں میں سگریٹ نوشی ممنوع ہے۔ [handbook_spring_2026, p50] اس کے علاوہ، ہڑتالیں کرنا، ہنگامہ آرائی، اور قانونی احکامات کی نافرمانی بھی ممنوع اعمال میں شامل ہیں۔ [handbook_spring_2026, p50] طلبا منشیات، تمباکو اور الکوحل کا استعمال یا اپنے پاس نہیں رکھ سکتے۔ [drug_handbook_2026, p3]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "drug_handbook_2026",
+    3
+   ],
+   [
+    "handbook_spring_2026",
+    50
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ]
+  ],
+  "seconds": 2.76
+ },
+ "50": {
+  "jawab": "جب طالبعلم مقررہ تاریخ تک کورس کے لیے رجسٹر نہیں ہوتا یا سمسٹر شروع ہونے کے 15 دن کے اندر فریز نہیں کرتا تو اس کا اندراج معطل ہو جاتا ہے [handbook_spring_2026, p21].",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 3,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    17
+   ],
+   [
+    "handbook_spring_2026",
+    21
+   ],
+   [
+    "handbook_spring_2026",
+    16
+   ],
+   [
+    "admission_policy",
+    21
+   ]
+  ],
+  "seconds": 1.4
+ },
+ "51": {
+  "jawab": "I don't know. This was not found in the official documents.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    103
+   ],
+   [
+    "drug_handbook_2026",
+    5
+   ],
+   [
+    "handbook_spring_2026",
+    50
+   ],
+   [
+    "handbook_spring_2026",
+    56
+   ],
+   [
+    "handbook_spring_2026",
+    41
+   ]
+  ],
+  "seconds": 1.63
+ },
+ "52": {
+  "jawab": "I don't know. This was not found in the official documents.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    26
+   ],
+   [
+    "admission_policy",
+    58
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    27
+   ],
+   [
+    "admission_policy",
+    59
+   ]
+  ],
+  "seconds": 1.64
+ },
+ "53": {
+  "jawab": "I don't know. This was not found in the official documents.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "prospectus_2026",
+    25
+   ],
+   [
+    "drug_handbook_2026",
+    2
+   ],
+   [
+    "prospectus_2026",
+    37
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "admission_policy",
+    59
+   ]
+  ],
+  "seconds": 2.95
+ },
+ "54": {
+  "jawab": "I don't know. This was not found in the official documents.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    13
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "admission_policy",
+    26
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "admission_policy",
+    59
+   ]
+  ],
+  "seconds": 1.64
+ },
+ "55": {
+  "jawab": "I don't know. This was not found in the official documents.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    100
+   ],
+   [
+    "handbook_spring_2026",
+    102
+   ],
+   [
+    "handbook_spring_2026",
+    100
+   ],
+   [
+    "handbook_spring_2026",
+    100
+   ],
+   [
+    "handbook_spring_2026",
+    101
+   ]
+  ],
+  "seconds": 3.07
+ },
+ "56": {
+  "jawab": "یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 1,
+  "sources": [
+   [
+    "admission_policy",
+    58
+   ],
+   [
+    "admission_policy",
+    59
+   ],
+   [
+    "handbook_spring_2026",
+    114
+   ],
+   [
+    "handbook_spring_2026",
+    80
+   ],
+   [
+    "handbook_spring_2026",
+    27
+   ]
+  ],
+  "seconds": 2.16
+ },
+ "57": {
+  "jawab": "یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔ [prospectus_2026, p42]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "prospectus_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    30
+   ],
+   [
+    "prospectus_2026",
+    52
+   ],
+   [
+    "admission_policy",
+    32
+   ],
+   [
+    "handbook_spring_2026",
+    36
+   ]
+  ],
+  "seconds": 1.73
+ },
+ "58": {
+  "jawab": "Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p103]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    103
+   ],
+   [
+    "handbook_spring_2026",
+    88
+   ],
+   [
+    "admission_policy",
+    50
+   ],
+   [
+    "admission_policy",
+    34
+   ],
+   [
+    "admission_policy",
+    37
+   ]
+  ],
+  "seconds": 1.77
+ },
+ "59": {
+  "jawab": "Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p110]",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    110
+   ],
+   [
+    "handbook_spring_2026",
+    109
+   ],
+   [
+    "handbook_spring_2026",
+    89
+   ],
+   [
+    "admission_policy",
+    18
+   ],
+   [
+    "admission_policy",
+    43
+   ]
+  ],
+  "seconds": 2.15
+ },
+ "60": {
+  "jawab": "I don't know. This was not found in the official documents.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "prospectus_2026",
+    34
+   ],
+   [
+    "handbook_spring_2026",
+    69
+   ],
+   [
+    "handbook_spring_2026",
+    72
+   ],
+   [
+    "handbook_spring_2026",
+    69
+   ],
+   [
+    "handbook_spring_2026",
+    109
+   ]
+  ],
+  "seconds": 1.79
+ }
+}

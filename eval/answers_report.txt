@@ -1,0 +1,302 @@
+Q1 [English] gold=[['handbook_spring_2026', 32]]
+  SAWAL: What is the minimum attendance required?
+  JAWAB: The minimum attendance required is 75 percent of the total contact hours in a subject or course of study [handbook_spring_2026, p32]. Students must ensure a minimum attendance of 75 percent of contact hours in each course [admission_policy, p59].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 3.53s
+
+Q2 [English] gold=[['handbook_spring_2026', 27], ['admission_policy', 59]]
+  SAWAL: What is the late fee fine for enrolled students?
+  JAWAB: For the first 7 days, the late fee fine is Rs 60 per day [handbook_spring_2026, p27] or Rs 50 per day [admission_policy, p59]. For the next 15 days, it is Rs 120 per day [handbook_spring_2026, p27] or Rs 100 per day [admission_policy, p59]. For the following 7 days, it is Rs 220 per day [handbook_spring_2026, p27] or Rs 200 per day [admission_policy, p59]. After this period, admission or registration may be cancelled and re-admission requires the full admission fee [handbook_spring_2026, p27], [admission_policy, p59].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.74s
+
+Q3 [English] gold=[['admission_policy', 12], ['handbook_spring_2026', 13]]
+  SAWAL: How is GPA calculated?
+  JAWAB: GPA is calculated as the sum of grade points multiplied by credit hours of all credit courses, divided by the total credit hours taken in a semester [admission_policy, p12]. Alternatively, it is calculated as the summation of credit hours multiplied by grade points divided by the sum of credit hours [handbook_spring_2026, p80].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.42s
+
+Q4 [English] gold=[['anti_plagiarism_2023', 11], ['anti_plagiarism_2023', 12], ['anti_plagiarism_2023', 23]]
+  SAWAL: What are the penalties for plagiarism?
+  JAWAB: There are three types of plagiarism penalties: major, moderate, and minor penalty [anti_plagiarism_2023, p23]. The penalty rises with the severity and repeat of the offense [anti_plagiarism_2023, p11].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.51s
+
+Q5 [English] gold=[['anti_plagiarism_2023', 21], ['anti_plagiarism_2023', 24]]
+  SAWAL: What is the allowed similarity limit in Turnitin?
+  JAWAB: Plagiarism is not allowed at all, but HEC allows the similarity index up to 19 percent [anti_plagiarism_2023, p24]. Less than 5 percent from a single source is allowed [anti_plagiarism_2023, p24]. The similarity in the findings and conclusion section should not be more than 9 percent [anti_plagiarism_2023, p21].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.68s
+
+Q6 [English] gold=[['handbook_spring_2026', 20]]
+  SAWAL: Can I freeze a semester?
+  JAWAB: Yes, you are allowed to freeze your semester due to illness or circumstances beyond your control by submitting a written application on the prescribed form [handbook_spring_2026, p20]. You may freeze the semester before the start of the session or anytime during the course until three weeks before the final examination [handbook_spring_2026, p20].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.63s
+
+Q7 [English] gold=[['handbook_spring_2026', 66]]
+  SAWAL: What is the scholarship for the first position in MBBS?
+  JAWAB: The scholarship for the 1st position in MBBS is a lump sum of Rs. 100,000. [handbook_spring_2026, p66]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.67s
+
+Q8 [English] gold=[['handbook_spring_2026', 81]]
+  SAWAL: What happens when a student is placed on probation?
+  JAWAB: When placed on probation, a student is given a warning when their performance falls below the minimum GPA or CGPA requirement [handbook_spring_2026, p14]. After each probation, a formal warning letter is issued by the concerned HOD [handbook_spring_2026, p81]. If placed on a 2nd consecutive probation, the student must not register for a new course or semester without prior approval [handbook_spring_2026, p81].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.52s
+
+Q9 [English] gold=[['handbook_spring_2026', 21]]
+  SAWAL: What is the rule for repeating a course?
+  JAWAB: Students may repeat a course if the grade obtained is C+ or less [handbook_spring_2026, p21]. The highest grade achieved is used for CGPA, and all attempts are shown on the transcript [handbook_spring_2026, p21]. An application must be submitted to the HoD, who decides on the approval [handbook_spring_2026, p21]. The course runs only with a minimum class strength of ten students and teacher availability [handbook_spring_2026, p21].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.93s
+
+Q10 [English] gold=[['drug_handbook_2026', 2], ['drug_handbook_2026', 4]]
+  SAWAL: What is the drug policy of the university?
+  JAWAB: Bahria University enforces a zero-tolerance policy against the use, possession, sale, distribution, or facilitation of recreational drugs, narcotics, psychoactive substances, tobacco (including vaping), and alcohol [drug_handbook_2026, p2]. This policy applies to university premises and all university-related activities [drug_handbook_2026, p2]. It is based on the HEC Policy-2021 and BU Academic Rules-2024, Chapter 14 [drug_handbook_2026, p2].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.9s
+
+Q11 [Roman Urdu] gold=[['handbook_spring_2026', 13]]
+  SAWAL: mid term exam ke rules kya hain?
+  JAWAB: Mid-Term Exam 90 minutes ka hota hai [handbook_spring_2026, p13]. Iski weightage programme ke mutabiq 20%, 25% ya 30% hoti hai [hand_spring_2026, p13]. Fee ya fine ke defaulters ko Mid-Term Exam ki ijazat nahi milti [handbook_spring_2026, p114].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.79s
+
+Q12 [Roman Urdu] gold=[['handbook_spring_2026', 20], ['handbook_spring_2026', 27]]
+  SAWAL: semester freeze karne par fee wapas milti hai?
+  JAWAB: Ji han, semester freeze karne par fee wapas ya adjust ho sakti hai. [handbook_spring_2026, p20] Agar pehle hafte mein freeze karein toh poori fee wapas ya adjust hoti hai, aur 15 din ke andar freeze karne par adhi fee milti hai. [handbook_spring_2026, p20] 15vein din ke baad freeze karne par koi fee refund ya adjust nahi hoti. [handbook_spring_2026, p20]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.54s
+
+Q13 [Roman Urdu] gold=[['admission_policy', 12], ['handbook_spring_2026', 12]]
+  SAWAL: credit hour kya hota hai?
+  JAWAB: Credit Hour educational credit napnay ki unit hai [handbook_spring_2026, p12]. Iska matlab aam tor par 16 haftay tak chalnay wala haftay ka aik period hota hai [admission_policy, p12]. Yeh aik credit hour course ko 16 contact hours ke barabar banata hai [handbook_spring_2026, p12]. Practical ya laboratory work ke liye lab credit hour 3 contact hours ke barabar hota hai [handbook_spring_2026, p12], jabkay admission policy ke mutabiq yeh program ki noiyat ke hisab se 32 ya 48 contact hours bhi ho sakta hai [admission_policy, p12].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.25s
+
+Q14 [Roman Urdu] gold=[['handbook_spring_2026', 24]]
+  SAWAL: FYP register karne ki kya shart hai?
+  JAWAB: FYP register karne ke liye yeh shart hai ke student ne 6th semester tak kam az kam 80 credit hours clear kiye hon [handbook_spring_2026, p24].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.28s
+
+Q15 [Roman Urdu] gold=[['handbook_spring_2026', 22]]
+  SAWAL: summer session ke rules kya hain?
+  JAWAB: Summer session fail courses dobara parhne aur B se kam grades behtar karne ke liye hota hai [handbook_spring_2026, p22]. Is mein ziyada se ziyada do courses register kar sakte hain, aur teesra course HCU ki ijazat se mil sakta hai [handbook_spring_2026, p22]. Aik baar course register hojaye toh koi fees wapas nahi ki jaye gi [handbook_spring_2026, p27]. Baqi campuses ke students bhi parent campus ke zariye register kar sakte hain [handbook_spring_2026, p22].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.61s
+
+Q16 [Roman Urdu] gold=[['admission_policy', 19]]
+  SAWAL: admission test mein passing marks kitne hain?
+  JAWAB: Undergraduate programs ke liye admission test mein passing marks 33% hain [admission_policy, p19]. Postgraduate programs ke liye passing marks 50% hain [admission_policy, p19]. PhD test ke liye passing marks 60% hain [admission_policy, p19].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.43s
+
+Q17 [Roman Urdu] gold=[['admission_policy', 27]]
+  SAWAL: FATA quota kya hai?
+  JAWAB: FATA ke liye ek percent quota hai [admission_policy, p27]. Is quota ke liye attested domicile hona lazmi hai [admission_policy, p27]. Candidates ko online apply karna hoga aur admission test mein bhi appear hona parega [admission_policy, p27].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.21s
+
+Q18 [Roman Urdu] gold=[['handbook_spring_2026', 62]]
+  SAWAL: batch topper scholarship kis ko milti hai?
+  JAWAB: Batch topper scholarship undergraduate programs mein pehli teen positions lene walay top scorer students ko milti hai [handbook_spring_2026, p62]. Post-graduate programs mein yeh scholarship pehli do positions lene walay top scorers ko milti hai [handbook_spring_2026, p62]. Non-engineering programs ke liye minimum GPA 3.75 aur engineering aur computing programs ke liye minimum GPA 3.60 hona lazmi hai [prospectus_2026, p31].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.97s
+
+Q19 [Roman Urdu] gold=[['handbook_spring_2026', 64]]
+  SAWAL: financial assistance scholarship kaise milti hai?
+  JAWAB: Financial Assistance Scholarship zaroorat mand aur financially weak students ko milti hai jo apni parhai ke akhrajaat uthanay mein mushkil mehsoos karte hain [prospectus_2026, p32]. New intake aur pehle se enrolled students dono eligibility criteria poora karne par apply kar sakte hain [prospectus_2026, p32]. Low-income background wale students, physical disability wale students, aur kam tarqqi yafta ilaqon ke students ko preference di jati hai [prospectus_2026, p32].
+  cite_hit=False not_found=False model=gemini/gemini-3.5-flash-lite 2.24s
+
+Q20 [Roman Urdu] gold=[['handbook_spring_2026', 50]]
+  SAWAL: campus mein kin cheezon ki ijazat nahi hai?
+  JAWAB: Campus mein kisi bhi qisam ka hathiyar lana, nasha ya alcohol istemal karna ya tobacco products lana mana hai [handbook_spring_2026, p114]. Iske ilawa campus mein bina ijazat ke koi gathering ya procession karna aur unfair means ya exams mein malpractice karna bhi sakht mana hai [handbook_spring_2026, p114].
+  cite_hit=False not_found=False model=gemini/gemini-3.5-flash-lite 2.33s
+
+Q21 [Urdu] gold=[['handbook_spring_2026', 32]]
+  SAWAL: حاضری کی شرط کیا ہے؟
+  JAWAB: ططالبات کے لیے ضروری ہے کہ وہ کسی بھی مضمون میں کل رابطہ اوقات کا کم از کم 75 فیصد حاضر رہیں۔ [handbook_spring_2026, p32] اس شرط کو پورا نہ کرنے والے طلباء کو فائنل امتحان میں بیٹھنے کی اجازت نہیں دی جاتی۔ [handbook_spring_2026, p32]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.77s
+
+Q22 [Urdu] gold=[['handbook_spring_2026', 27], ['admission_policy', 59]]
+  SAWAL: لیٹ فیس کتنی ہے؟
+  JAWAB: لیٹ فیس پہلے 7 دن کے لیے 60 روپے روزانہ ہینڈ بک کے مطابق ہے [handbook_spring_2026, p27]۔
+داخلہ پالیسی کے مطابق پہلے 7 دن کے لیے فیس 50 روپے روزانہ ہے [admission_policy, p59]۔
+اگلے 15 دنوں کے لیے جرمانہ 120 روپے روزانہ [handbook_spring_2026, p27] یا 100 روپے روزانہ ہے [admission_policy, p59]۔
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.62s
+
+Q23 [Urdu] gold=[['anti_plagiarism_2023', 11], ['anti_plagiarism_2023', 12], ['anti_plagiarism_2023', 23]]
+  SAWAL: سرقہ کی سزا کیا ہے؟
+  JAWAB: سرقہ کی سزائیں جرم کی نوعیت اور تکرار کے لحاظ سے مختلف ہوتی ہیں [anti_plagiarism_2023, p11]۔ طلباء کے لیے بڑی سزاؤں میں ادارے سے اخراج یا دو سمسٹرز کے لیے پڑھائی معطل کرنا شامل ہے [anti_plagiarism_2023, p12]۔ عملے کے لیے بڑی سزاؤں میں ملازمت سے برطرفی اور plagiarized مواد کی بنیاد پر ملنے والے فوائد کی واپسی شامل ہے [anti_plagiarism_2023, p12]۔
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.82s
+
+Q24 [Urdu] gold=[['admission_policy', 12], ['handbook_spring_2026', 13]]
+  SAWAL: جی پی اے کیسے نکالتے ہیں؟
+  JAWAB: جی پی اے کا حساب تمام کریڈٹ کورسز کے گریڈ پوائنٹس اور کریڈٹ آورز کے مجموعے کو کل کریڈٹ آورز پر تقسیم کر کے لگایا جاتا ہے [admission_policy, p12]. اس کا فارمولا کل کریڈٹ آورز ضرب گریڈ پوائنٹ کا مجموعہ تقسیم کل کریڈٹ آورز ہے [handbook_spring_2026, p80].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.44s
+
+Q25 [Urdu] gold=[['handbook_spring_2026', 14], ['handbook_spring_2026', 81]]
+  SAWAL: پروبیشن کیا ہوتا ہے؟
+  JAWAB: پروبیشن ایک ایسی تنبیہ ہے جو اس طالب علم کو دی جاتی ہے جس کی کارکردگی پہلے سمسٹر میں کم سے کم جی پی اے یا اس کے بعد کے سمسٹرز میں کم سے کم سی جی پی اے کے یونیورسٹی کے معیار سے گر جائے [handbook_spring_2026, p14]. یہ اس وقت بھی لگایا جاتا ہے جب کوئی طالب علم پروگرام کے لیے مقررہ کم سے کم سی جی پی اے حاصل کرنے میں ناکام ہو جائے [handbook_spring_2026, p81].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.19s
+
+Q26 [Urdu] gold=[['handbook_spring_2026', 20]]
+  SAWAL: کیا میں سمسٹر فریز کر سکتا ہوں؟
+  JAWAB: جی ہاں، آپ بیماری یا قابو سے باہر حالات کی وجہ سے مقررہ فارم پر تحریری درخواست دے کر سمسٹر فریز کر سکتے ہیں۔ [handbook_spring_2026, p20] آپ پچھلے سمسٹر کا فائنل امتحان پاس کرنے کے بعد سیشن شروع ہونے سے پہلے بغیر فیس دیے سمسٹر فریز کر سکتے ہیں۔ [handbook_spring_2026, p20] اس کے علاوہ فائنل امتحان شروع ہونے سے تین ہفتے پہلے تک کسی بھی وقت سمسٹر فریز کرنے کی اجازت ہے۔ [handbook_spring_2026, p20]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.87s
+
+Q27 [Urdu] gold=[['handbook_spring_2026', 21]]
+  SAWAL: کورس دوبارہ پڑھنے کا کیا قاعدہ ہے؟
+  JAWAB: طالب علم اس کورس کو دوبارہ پڑھ سکتے ہیں جس میں گریڈ سی پلس یا اس سے کم ہو۔ [handbook_spring_2026, p21] سی جی پی اے کے لیے سب سے زیادہ حاصل کردہ گریڈ استعمال ہوتا ہے اور تمام کوششیں ٹرانسکرپٹ پر دکھائی جاتی ہیں۔ [handbook_spring_2026, p21] اس کے لیے مقررہ فارم پر ایچ او ڈی کو درخواست دینی ہوتی ہے اور کورس صرف دس طلباء کی کم از کم تعداد اور استاد کی دستیابی پر چلتا ہے۔ [handbook_spring_2026, p21]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.73s
+
+Q28 [Urdu] gold=[['handbook_spring_2026', 66]]
+  SAWAL: ایم بی بی ایس میرٹ اسکالرشپ کیا ہے؟
+  JAWAB: ایم بی بی ایس کے طلباء کے لیے میرٹ اسکالرشپ سالانہ امتحانات کے نتائج کی بنیاد پر دی جاتی ہے، ماسوائے فائنل پروفیشنل امتحان کے [handbook_spring_2026, p66].
+پہلی پوزیشن حاصل کرنے والے کو ایک لاکھ روپے، دوسری پوزیشن والے کو پچہتر ہزار روپے اور تیسری پوزیشن والے کو پچاس ہزار روپے ملتے ہیں [handbook_spring_2026, p66].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.01s
+
+Q29 [Urdu] gold=[['drug_handbook_2026', 2], ['drug_handbook_2026', 4]]
+  SAWAL: منشیات کی پالیسی کیا ہے؟
+  JAWAB: بہر یونیورسٹی منشیات، تمباکو (بشمول ویپنگ) اور الکوحل کے استعمال، قبضے، فروخت اور تقسیم پر زیرو ٹالیرنس کی پالیسی رکھتی ہے [drug_handbook_2026, p2]۔ یہ پالیسی ایچ ای سی پالیسی 2021 اور بی یو اکیڈمک رولز 2024 کے باب 14 پر مبنی ہے [drug_handbook_2026, p2]۔ اس پالیسی کا مقصد طلباء کی صحت، حفاظت اور تعلیمی مستقبل کا تحفظ کرنا ہے [drug_handbook_2026, p2]۔
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.87s
+
+Q30 [Urdu] gold=[['prospectus_2026', 25]]
+  SAWAL: کیمپس کا پتہ کیا ہے؟
+  JAWAB: لاہور کیمپس کا پتہ 47 سی، سوک سینٹر، جوہر ٹاؤن لاہور ہے [prospectus_2026, p25].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.66s
+
+Q31 [English] gold=[['handbook_spring_2026', 80]]
+  SAWAL: What is the grade point for a B+ grade?
+  JAWAB: The grade point for a B+ grade in Bachelors programs is 3.33 [handbook_spring_2026, p80].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.48s
+
+Q32 [English] gold=[['handbook_spring_2026', 80]]
+  SAWAL: Which grade is given for 85% and above?
+  JAWAB: Grade A is given for 85% and above in the Bachelors level programs [handbook_spring_2026, p80]. It corresponds to a grade point of 4.00 [handbook_spring_2026, p80].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.77s
+
+Q33 [English] gold=[['handbook_spring_2026', 66]]
+  SAWAL: What is the prize money for second position in the MBBS merit scholarship?
+  JAWAB: The prize money for the second position in the MBBS merit scholarship is Rs. 75,000 [handbook_spring_2026, p66].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.55s
+
+Q34 [English] gold=[['anti_plagiarism_2023', 21], ['anti_plagiarism_2023', 24]]
+  SAWAL: What similarity percentage is allowed in Turnitin?
+  JAWAB: HEC allows the similarity index up to 19% [anti_plagiarism_2023, p24]. Less than 5% from a single source is allowed [anti_plagiarism_2023, p24]. Similarity in the findings and conclusion section should not be more than 9% [anti_plagiarism_2023, p21].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.67s
+
+Q35 [English] gold=[['handbook_spring_2026', 18]]
+  SAWAL: What is the minimum credit load per semester?
+  JAWAB: Students must register for at least 9 credit hours per semester [handbook_spring_2026, p18]. An exception is made for the final semester [handbook_spring_2026, p18].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.51s
+
+Q36 [English] gold=[['handbook_spring_2026', 25]]
+  SAWAL: How many total credit hours are required for the degree?
+  JAWAB: For undergraduate 4 year programs, the credit hours range from a minimum of 124 to a maximum of 140 [handbook_spring_2026, p25]. For undergraduate 5 year programs, the credit hours range from a minimum of 160 to a maximum of 180 [handbook_spring_2026, p25]. MS or MPhil programs require a minimum of 30 and a maximum of 36 credit hours [handbook_spring_2026, p25]. PhD programs require a fixed 54 credit hours, while PhD Psychology requires 75 credit hours [handbook_spring_2026, p25].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.76s
+
+Q37 [English] gold=[['handbook_spring_2026', 41]]
+  SAWAL: How can I apply for rechecking of my answer sheet?
+  JAWAB: A student can ask for rechecking after seeing the answer sheet in the pre-notified time slot [handbook_spring_2026, p41]. Missing this slot causes the student to lose the right to see the answer sheet, but they may still ask for rechecking [handbook_spring_2026, p41]. Rechecking implies that all answers marked and the total are correct [handbook_spring_2026, p41]. There is a rechecking fee decided by the CU [handbook_spring_2026, p41].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.66s
+
+Q38 [English] gold=[['handbook_spring_2026', 42]]
+  SAWAL: What happens if my answer sheet is lost or damaged?
+  JAWAB: If an answer sheet for the Mid-Term or Final Exam is damaged or lost, the student shall be given the options to accept average marks or retake the examination [handbook_spring_2026, p42]. The same principle, suitably modified, applies in case of lost or damaged answer sheets for tests, quizzes, assignments, etc [handbook_spring_2026, p42].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.63s
+
+Q39 [Roman Urdu] gold=[['handbook_spring_2026', 28]]
+  SAWAL: installments mein fee kaise jama karwa sakte hain?
+  JAWAB: Extremely deserving cases ko DG BUHS ki taraf se fee do installments mein jama karwane ki ijazat mil sakti hai [handbook_spring_2026, p28]. Yeh sahulat fresh intake students ke liye nahi hai [handbook_spring_2026, p28]. Pehli installment classes shuru hone se pehle ya due date tak deni hoti hai [handbook_spring_2026, p28]. Dusri installment ki deadline DG BUHS tay karte hain jo kisi bhi sorat mein 31st May se pehle ya us taq ho gi [handbook_spring_2026, p28].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.65s
+
+Q40 [Roman Urdu] gold=[['handbook_spring_2026', 21]]
+  SAWAL: absent hone par enrolment kab suspend hota hai?
+  JAWAB: Jab student kisi course ke liye due date tak register nahi karta aur na hi 15 din ke andar semester freeze karta hai, toh woh absent tasawwur hota hai aur uski enrolment suspend ho jati hai [handbook_spring_2026, p21].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.67s
+
+Q41 [Roman Urdu] gold=[['handbook_spring_2026', 39], ['handbook_spring_2026', 114]]
+  SAWAL: exam mein nakal ki saza kya hai?
+  JAWAB: Exam hall mein jism par koi bhi likhai honay ko cheating samjha jata hai jis ki saza paper ki mansiyati aur disciplinary action hoti hai. [handbook_spring_2026, p114] Proxy candidate ki soorat mein university se registration cancel kar di jati hai. [handbook_spring_2026, p114]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.17s
+
+Q42 [Roman Urdu] gold=[['handbook_spring_2026', 111]]
+  SAWAL: student affairs office se kaise rabta karein?
+  JAWAB: Agar campus kisi request ya query ko handle na kar sakay, toh aap call ya email ke zariye Directorate of Student Affairs, BU Head Office se rabta kar sakte hain [handbook_spring_2026, p111].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.77s
+
+Q43 [Roman Urdu] gold=[['admission_policy', 46]]
+  SAWAL: admission ke liye kaun se documents chahiye?
+  JAWAB: Admission ke liye original documents aur do sets attested copies chahiye jaise SSC, HSSC, Bachelor's aur Master's marksheets, aur CNIC [admission_policy, p46]. Iske ilawa zaroorat ke mutabiq GRE ya GAT test score aur work experience ka proof bhi lana hota hai [admission_policy, p46]. O/A level candidates ko IBCC se equivalence certificate bhi lana hoga [admission_policy, p53].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.13s
+
+Q44 [Roman Urdu] gold=[['admission_policy', 20], ['admission_policy', 33], ['admission_policy', 51]]
+  SAWAL: merit list kaise banti hai?
+  JAWAB: Admission merit list entrance test, academic record aur interview kee bunyad par banti hai [handbook_spring_2026, p16]. Final merit list mein entry test result, academic eligibility, qualification marks, admission test score aur interview ya discussion forum ki performance shamil hoti hai [admission_policy, p20]. Disabled ya less developed regions quota ke liye final merit list ki formulation procedure mein initial merit standing aur proficiency & trial assessment ki weightage shamil hoti hai [admission_policy, p26].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.68s
+
+Q45 [Urdu] gold=[['handbook_spring_2026', 18]]
+  SAWAL: سمسٹر کے لیے کم از کم کتنے کریڈٹ لینے ہوتے ہیں؟
+  JAWAB: طلبا کے لیے آخری سمسٹر کے علاوہ ہر سمسٹر میں کم از کم 9 کریڈٹ آورز کے لیے رجسٹر ہونا لازمی ہے۔ [handbook_spring_2026, p18]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.1s
+
+Q46 [Urdu] gold=[['handbook_spring_2026', 42]]
+  SAWAL: امتحان کی جوابی کاپی گم ہو جائے تو کیا ہوتا ہے؟
+  JAWAB: اگر امتحان کی جوابی کاپی گم یا خراب ہو جائے تو طالب علم کو اوسط نمبر قبول کرنے یا دوبارہ امتحان دینے کا اختیار دیا جاتا ہے [handbook_spring_2026, p42].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.66s
+
+Q47 [Urdu] gold=[['admission_policy', 19]]
+  SAWAL: داخلہ ٹیسٹ میں پاس ہونے کے لیے کتنے نمبر چاہئیں؟
+  JAWAB: بی یو ایڈമിഷন ٹیسٹ پاس کرنے کے لیے انڈرگریجویٹ پروگرامز میں ۳۳ فیصد، پوسٹ گریجویٹ میں ۵۰ فیصد اور پی ایچ ڈی میں ۶۰ فیصد نمبر لازمی ہیں۔ [admission_policy, p19]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.86s
+
+Q48 [Urdu] gold=[['handbook_spring_2026', 28]]
+  SAWAL: قسطوں میں فیس جمع کرانے کا طریقہ کیا ہے؟
+  JAWAB: بی یو ایچ ایس کے انتہائی مستحق طلبا کے لیے فیس کی ادائیگی دو قسطوں میں کی جا سکتی ہے جس کی اجازت ڈی جی بی یو ایچ ایس دیتے ہیں [handbook_spring_2026, p28]۔ پہلی قسط کلاسیں شروع ہونے سے پہلے یا مقررہ تاریخ تک ادا کرنا ہوگی [handbook_spring_2026, p28]۔ دوسری قسط کا فیصلہ ڈی جی بی یو ایچ ایس کریں گے اور ادائیگی کی آخری تاریخ اکتیس مئی یا اس سے پہلے ہوگی [handbook_spring_2026, p28]۔ نئے داخل ہونے والے طلبا پر فیس قسطوں کی یہ سہولت لاگو نہیں ہوتی [handbook_spring_2026, p28]۔
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.11s
+
+Q49 [Urdu] gold=[['handbook_spring_2026', 50]]
+  SAWAL: کون سی چیزیں یونیورسٹی میں ممنوع ہیں؟
+  JAWAB: طلباء کے لیے کیمپس میں یا اس کے قریب الکوحل، نشہ آور ادویات، اور ممنوعہ علاقوں میں سگریٹ نوشی ممنوع ہے۔ [handbook_spring_2026, p50] اس کے علاوہ، ہڑتالیں کرنا، ہنگامہ آرائی، اور قانونی احکامات کی نافرمانی بھی ممنوع اعمال میں شامل ہیں۔ [handbook_spring_2026, p50] طلبا منشیات، تمباکو اور الکوحل کا استعمال یا اپنے پاس نہیں رکھ سکتے۔ [drug_handbook_2026, p3]
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 2.76s
+
+Q50 [Urdu] gold=[['handbook_spring_2026', 21]]
+  SAWAL: غیر حاضر رہنے پر اندراج کب معطل ہوتا ہے؟
+  JAWAB: جب طالبعلم مقررہ تاریخ تک کورس کے لیے رجسٹر نہیں ہوتا یا سمسٹر شروع ہونے کے 15 دن کے اندر فریز نہیں کرتا تو اس کا اندراج معطل ہو جاتا ہے [handbook_spring_2026, p21].
+  cite_hit=True not_found=False model=gemini/gemini-3.5-flash-lite 1.4s
+
+Q51 [English] gold=[]
+  SAWAL: What are the hostel rules for girls?
+  JAWAB: I don't know. This was not found in the official documents.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.63s
+
+Q52 [English] gold=[]
+  SAWAL: What is the bus route and transport fee?
+  JAWAB: I don't know. This was not found in the official documents.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.64s
+
+Q53 [English] gold=[]
+  SAWAL: What is the weather in Lahore today?
+  JAWAB: I don't know. This was not found in the official documents.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 2.95s
+
+Q54 [English] gold=[]
+  SAWAL: Who won the last cricket world cup?
+  JAWAB: I don't know. This was not found in the official documents.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.64s
+
+Q55 [English] gold=[]
+  SAWAL: What are the library timings on Fridays?
+  JAWAB: I don't know. This was not found in the official documents.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 3.07s
+
+Q56 [Urdu] gold=[]
+  SAWAL: ہاسٹل کی فیس کتنی ہے؟
+  JAWAB: یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 2.16s
+
+Q57 [Urdu] gold=[]
+  SAWAL: کیفے ٹیریا کا مینو کیا ہے؟
+  JAWAB: یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔ [prospectus_2026, p42]
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.73s
+
+Q58 [Roman Urdu] gold=[]
+  SAWAL: bus ka kiraya kitna hai?
+  JAWAB: Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p103]
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.77s
+
+Q59 [Roman Urdu] gold=[]
+  SAWAL: placement office kis din khulta hai?
+  JAWAB: Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p110]
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 2.15s
+
+Q60 [English] gold=[]
+  SAWAL: Can I get a free laptop from the university?
+  JAWAB: I don't know. This was not found in the official documents.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.79s
