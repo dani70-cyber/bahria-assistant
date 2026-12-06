@@ -1,7 +1,11 @@
 import networkx as nx
 
 from kg_data import SUBJECT_KEYWORDS, TRIPLES
+from urdu_keywords import URDU_KEYWORDS
 
+for _s, _w in URDU_KEYWORDS.items():
+    if _s in SUBJECT_KEYWORDS:
+        SUBJECT_KEYWORDS[_s] = SUBJECT_KEYWORDS[_s] + _w
 
 def build_graph():
     """Triples se MultiDiGraph: subject --relation--> object (edge par doc, page)."""
