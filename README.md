@@ -47,7 +47,7 @@ flowchart LR
     F --> P[Prompt:<br/>KG facts + chunks]
     K --> P
     P --> M[LLM with fallback<br/>Gemini → Groq]
-    M --> A[Answer + citations<br/>or "I don't know"]
+    M --> A[Answer + citations<br/>or no answer]
     A --> UI[React UI · Web UI · Discord bot]
 ```
 
