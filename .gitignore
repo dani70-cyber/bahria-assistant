@@ -5,3 +5,8 @@ __pycache__/
 *.code-workspace
 data/raw/
 data/chroma/kg_dump*.txt
+kg_dump*.txt
+
+data/chroma/
+web-react/node_modules/
+web-react/dist/

@@ -1,0 +1,193 @@
+.page {
+    max-width: 920px;
+    margin: 0 auto;
+    animation: pageIn var(--t-med) ease both;
+}
+
+.page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.page-head small {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1.6px;
+}
+
+.page-head h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.search {
+    min-width: 260px;
+    background: var(--bg-0);
+    color: var(--text);
+    outline: 0;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 9px 16px;
+    font-size: 13px;
+    transition: all var(--t-fast) ease;
+}
+
+.search:focus {
+    border-color: var(--line-strong);
+    box-shadow: var(--glow);
+}
+
+.empty-box {
+    border: 1px dashed var(--line);
+    border-radius: var(--r-lg);
+    padding: 28px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.hist-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hist-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 12px 4px 4px;
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    background: rgba(11, 20, 38, 0.6);
+    transition: all var(--t-fast) ease;
+}
+
+.hist-item:hover {
+    border-color: var(--line-strong);
+    box-shadow: var(--glow);
+}
+
+.hist-open {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: left;
+    background: none;
+    border: 0;
+    padding: 12px;
+}
+
+.hist-open b {
+    font-size: 14px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hist-open span {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.confirm {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.info-card {
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    padding: 18px;
+    background: rgba(11, 20, 38, 0.6);
+    transition: border-color var(--t-fast) ease;
+}
+
+.info-card:hover {
+    border-color: var(--line-strong);
+}
+
+.info-card.wide {
+    grid-column: 1 / -1;
+}
+
+.info-card small {
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 1.6px;
+}
+
+.info-card p {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #b8d1df;
+}
+
+.steps {
+    margin: 12px 0 0 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.steps li {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #b8d1df;
+}
+
+.steps b {
+    display: block;
+    color: var(--text);
+}
+
+.steps span {
+    color: var(--muted);
+}
+
+@media (max-width: 768px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        min-width: 0;
+        width: 100%;
+    }
+}
+/* Documents page */
+.doc-filter { width: max-content; margin-bottom: 18px; }
+.doc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.doc-card { display: flex; flex-direction: column; gap: 12px; border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px; background: rgba(11, 20, 38, 0.6); transition: all var(--t-fast) ease; }
+.doc-card:hover { border-color: var(--line-strong); box-shadow: var(--glow); transform: translateY(-2px); }
+.doc-card h3 { font-size: 15px; font-weight: 600; line-height: 1.4; flex: 1; }
+.doc-stats { display: flex; gap: 24px; }
+.doc-stats div { display: flex; flex-direction: column; }
+.doc-stats b { font-size: 20px; color: var(--cyan); font-variant-numeric: tabular-nums; }
+.doc-stats span { font-size: 11px; color: var(--muted); }
+.badge { font-size: 9px; font-weight: 700; letter-spacing: 1px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--cyan); }
+.badge.info { color: #ffb454; border-color: #6b4a1a; }
+.doc-card .ghost:disabled { opacity: 0.45; cursor: not-allowed; }
+.doc-skel i { display: block; height: 10px; border-radius: 6px; background: linear-gradient(90deg, #0d2a40 25%, #14425f 50%, #0d2a40 75%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
+.doc-skel i:nth-child(1) { width: 30%; }
+.doc-skel i:nth-child(2) { width: 80%; height: 14px; }
+.doc-skel i:nth-child(3) { width: 50%; }

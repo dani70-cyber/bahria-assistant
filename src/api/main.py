@@ -20,7 +20,8 @@ app = FastAPI(title="Bahria University Smart Assistant", version="0.1")
 
 # Aik waqt mein aik sawal: LLM ke per-minute limits aur model thread-safety ke liye
 _lock = threading.Lock()
-
+from stats import router as stats_router  # noqa: E402
+app.include_router(stats_router)
 
 class AskRequest(BaseModel):
     question: str = Field(..., min_length=2, max_length=500)
