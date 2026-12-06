@@ -288,13 +288,13 @@ Q57 [Urdu] gold=[]
 
 Q58 [Roman Urdu] gold=[]
   SAWAL: bus ka kiraya kitna hai?
-  JAWAB: Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p103]
-  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.77s
+  JAWAB: Yeh maloom nahi, official documents mein nahi mila.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 9.87s
 
 Q59 [Roman Urdu] gold=[]
   SAWAL: placement office kis din khulta hai?
-  JAWAB: Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p110]
-  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 2.15s
+  JAWAB: Yeh maloom nahi, official documents mein nahi mila.
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.73s
 
 Q60 [English] gold=[]
   SAWAL: Can I get a free laptop from the university?

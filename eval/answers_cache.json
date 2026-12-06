@@ -1595,62 +1595,6 @@
   ],
   "seconds": 1.73
  },
- "58": {
-  "jawab": "Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p103]",
-  "model": "gemini/gemini-3.5-flash-lite",
-  "kg_facts": 0,
-  "sources": [
-   [
-    "handbook_spring_2026",
-    103
-   ],
-   [
-    "handbook_spring_2026",
-    88
-   ],
-   [
-    "admission_policy",
-    50
-   ],
-   [
-    "admission_policy",
-    34
-   ],
-   [
-    "admission_policy",
-    37
-   ]
-  ],
-  "seconds": 1.77
- },
- "59": {
-  "jawab": "Yeh maloom nahi, official documents mein nahi mila. [handbook_spring_2026, p110]",
-  "model": "gemini/gemini-3.5-flash-lite",
-  "kg_facts": 0,
-  "sources": [
-   [
-    "handbook_spring_2026",
-    110
-   ],
-   [
-    "handbook_spring_2026",
-    109
-   ],
-   [
-    "handbook_spring_2026",
-    89
-   ],
-   [
-    "admission_policy",
-    18
-   ],
-   [
-    "admission_policy",
-    43
-   ]
-  ],
-  "seconds": 2.15
- },
  "60": {
   "jawab": "I don't know. This was not found in the official documents.",
   "model": "gemini/gemini-3.5-flash-lite",
@@ -1678,5 +1622,61 @@
    ]
   ],
   "seconds": 1.79
+ },
+ "58": {
+  "jawab": "Yeh maloom nahi, official documents mein nahi mila.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    103
+   ],
+   [
+    "handbook_spring_2026",
+    88
+   ],
+   [
+    "admission_policy",
+    50
+   ],
+   [
+    "admission_policy",
+    34
+   ],
+   [
+    "admission_policy",
+    37
+   ]
+  ],
+  "seconds": 9.87
+ },
+ "59": {
+  "jawab": "Yeh maloom nahi, official documents mein nahi mila.",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "handbook_spring_2026",
+    110
+   ],
+   [
+    "handbook_spring_2026",
+    109
+   ],
+   [
+    "handbook_spring_2026",
+    89
+   ],
+   [
+    "admission_policy",
+    18
+   ],
+   [
+    "admission_policy",
+    43
+   ]
+  ],
+  "seconds": 1.73
  }
 }

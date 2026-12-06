@@ -84,6 +84,12 @@ def answer(question, k=5, reply_language=None):
     t3 = time.time()
     answer.last_timings = {"kg": t1 - t0, "retrieve": t2 - t1, "llm": t3 - t2}
     answer.last_language = language
+    import re
+    low = text.lower()
+    refusal = ("maloom nahi" in low or "don't know" in low or "don’t know" in low
+               or "not found in the official" in low or "معلوم نہیں" in text)
+    if refusal and len(text) < 220:
+        text = re.sub(r"\s*\[[^\]]*\]", "", text).strip()
     return text, chunks, facts, used
 
 

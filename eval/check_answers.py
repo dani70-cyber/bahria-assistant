@@ -31,3 +31,4 @@ EXPECT = {1: "75", 7: "100,000", 31: "3.33", 32: "4.00", 33: "75,000"}
 for i, s in EXPECT.items():
     ok = s in cache[str(i)]["jawab"]
     print(f"Q{i} expect '{s}': {'PASS' if ok else 'FAIL'}")
+    
