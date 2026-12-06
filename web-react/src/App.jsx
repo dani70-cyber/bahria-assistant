@@ -7,6 +7,7 @@ import About from './pages/About'
 import { useChat } from './hooks/useChat'
 import { useSpeech } from './hooks/useSpeech'
 import { useVoice } from './hooks/useVoice'
+import BootSequence from './components/BootSequence'
 
 const NAV = [
   { id: 'assistant', label: 'Assistant', icon: '\u25C9' },
@@ -29,6 +30,7 @@ export default function App() {
   const [now, setNow] = useState(new Date())
   const [online, setOnline] = useState(null)
   const [mode, setMode] = useState('docs')
+  const [booting, setBooting] = useState(true)
 
   const chat = useChat(mode)
   const speech = useSpeech()
@@ -72,6 +74,7 @@ export default function App() {
 
   return (
     <div className="shell">
+      {booting && <BootSequence online={online} onDone={() => setBooting(false)} />}
       <aside className={`sidebar${collapsed ? ' collapsed' : ''}${navOpen ? ' open' : ''}`}>
         <div className="brand">
           <span className="brand-mark">BU</span>
