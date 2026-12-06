@@ -1567,34 +1567,6 @@
   ],
   "seconds": 2.16
  },
- "57": {
-  "jawab": "یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔ [prospectus_2026, p42]",
-  "model": "gemini/gemini-3.5-flash-lite",
-  "kg_facts": 0,
-  "sources": [
-   [
-    "prospectus_2026",
-    42
-   ],
-   [
-    "handbook_spring_2026",
-    30
-   ],
-   [
-    "prospectus_2026",
-    52
-   ],
-   [
-    "admission_policy",
-    32
-   ],
-   [
-    "handbook_spring_2026",
-    36
-   ]
-  ],
-  "seconds": 1.73
- },
  "60": {
   "jawab": "I don't know. This was not found in the official documents.",
   "model": "gemini/gemini-3.5-flash-lite",
@@ -1678,5 +1650,33 @@
    ]
   ],
   "seconds": 1.73
+ },
+ "57": {
+  "jawab": "یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "kg_facts": 0,
+  "sources": [
+   [
+    "prospectus_2026",
+    42
+   ],
+   [
+    "handbook_spring_2026",
+    30
+   ],
+   [
+    "prospectus_2026",
+    52
+   ],
+   [
+    "admission_policy",
+    32
+   ],
+   [
+    "handbook_spring_2026",
+    36
+   ]
+  ],
+  "seconds": 7.49
  }
 }

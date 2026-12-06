@@ -283,8 +283,8 @@ Q56 [Urdu] gold=[]
 
 Q57 [Urdu] gold=[]
   SAWAL: کیفے ٹیریا کا مینو کیا ہے؟
-  JAWAB: یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔ [prospectus_2026, p42]
-  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 1.73s
+  JAWAB: یہ معلوم نہیں، سرکاری دستاویزات میں نہیں ملا۔
+  cite_hit=None not_found=True model=gemini/gemini-3.5-flash-lite 7.49s
 
 Q58 [Roman Urdu] gold=[]
   SAWAL: bus ka kiraya kitna hai?
