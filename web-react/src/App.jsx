@@ -126,7 +126,7 @@ export default function App() {
               aria-expanded={navOpen}
             >{'\u2630'}</button>
             <div className="greet">
-              <h1>{greeting(now)}, Daniyal</h1>
+              <h1>{greeting(now)}, Gentleman!</h1>
               <p className="muted">
                 {now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
               </p>
