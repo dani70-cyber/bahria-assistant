@@ -15,6 +15,8 @@ sys.path.append(os.path.join(os.path.dirname(__file__), "..", "rag"))
 from answer import answer, LANG_RULE  # noqa: E402
 from llm import generate  # noqa: E402
 from lang import detect_language  # noqa: E402
+from actions import try_attendance  # noqa: E402  (src/api/actions.py: attendance calculator)
+from leave import try_leave  # noqa: E402  (src/api/leave.py: leave application draft)
 
 app = FastAPI(title="Bahria University Smart Assistant", version="0.1")
 
@@ -47,6 +49,7 @@ class AskResponse(BaseModel):
     model: str
     seconds: float
     mode: str = "docs"
+    route: str = "policy"   # policy (RAG) | attendance | leave | general
 
 
 def general_prompt(language):
@@ -78,7 +81,30 @@ def ask(req: AskRequest):
         print(f"[ask:general] {seconds}s | {used} | {question[:80]}")
         return AskResponse(
             answer=text, sources=[], language=language, kg_facts=0,
-            model=used, seconds=seconds, mode="general",
+            model=used, seconds=seconds, mode="general", route="general",
+        )
+
+    # ---- Router: leave draft -> attendance calculator -> warna neeche RAG ----
+    language = req.reply_language or detect_language(question)
+
+    with _lock:
+        draft = try_leave(question, language, generate)
+    if draft is not None:
+        text, used, language = draft
+        seconds = round(time.time() - start, 2)
+        print(f"[ask:leave] {seconds}s | {used} | {question[:80]}")
+        return AskResponse(
+            answer=text, sources=[], language=language, kg_facts=0,
+            model=used, seconds=seconds, mode="docs", route="leave",
+        )
+
+    calc = try_attendance(question, language)
+    if calc is not None:
+        seconds = round(time.time() - start, 2)
+        print(f"[ask:attendance] {seconds}s | calculator | {question[:80]}")
+        return AskResponse(
+            answer=calc, sources=[], language=language, kg_facts=0,
+            model="calculator", seconds=seconds, mode="docs", route="attendance",
         )
 
     with _lock:
